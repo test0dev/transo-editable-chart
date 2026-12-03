@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="561.6pt" height="295.2pt" viewBox="0 0 561.6 295.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:description>{"dataSha256": "7b275d597b12dc70793a9c2d7dc0c248b7e1921e71edf2b77082b60495dcd851", "targets": {"chart-title": {"editor": "title", "label": "图标题", "path": ["title"]}, "x-axis-title": {"editor": "axisTitle", "label": "X 轴标题", "path": ["axes", "x", "title"], "fallback": "采样序号"}, "scale-x": {"editor": "scale", "label": "X 轴刻度", "axis": "x"}, "y-axis-title": {"editor": "axisTitle", "label": "Y 轴标题", "path": ["axes", "y", "title"], "fallback": "振幅"}, "scale-y": {"editor": "scale", "label": "Y 轴刻度", "axis": "y"}, "data-value-0": {"editor": "value", "label": "振幅", "row": 0, "column": "振幅"}, "data-value-1": {"editor": "value", "label": "振幅", "row": 1, "column": "振幅"}, "data-value-2": {"editor": "value", "label": "振幅", "row": 2, "column": "振幅"}, "data-value-3": {"editor": "value", "label": "振幅", "row": 3, "column": "振幅"}, "data-value-4": {"editor": "value", "label": "振幅", "row": 4, "column": "振幅"}, "data-value-5": {"editor": "value", "label": "振幅", "row": 5, "column": "振幅"}, "data-value-6": {"editor": "value", "label": "振幅", "row": 6, "column": "振幅"}, "data-value-7": {"editor": "value", "label": "振幅", "row": 7, "column": "振幅"}, "data-value-8": {"editor": "value", "label": "振幅", "row": 8, "column": "振幅"}, "data-value-9": {"editor": "value", "label": "振幅", "row": 9, "column": "振幅"}, "data-value-10": {"editor": "value", "label": "振幅", "row": 10, "column": "振幅"}, "data-value-11": {"editor": "value", "label": "振幅", "row": 11, "column": "振幅"}, "data-value-12": {"editor": "value", "label": "振幅", "row": 12, "column": "振幅"}, "data-value-13": {"editor": "value", "label": "振幅", "row": 13, "column": "振幅"}, "data-value-14": {"editor": "value", "label": "振幅", "row": 14, "column": "振幅"}, "data-value-15": {"editor": "value", "label": "振幅", "row": 15, "column": "振幅"}, "data-value-16": {"editor": "value", "label": "振幅", "row": 16, "column": "振幅"}, "data-value-17": {"editor": "value", "label": "振幅", "row": 17, "column": "振幅"}, "data-value-18": {"editor": "value", "label": "振幅", "row": 18, "column": "振幅"}, "data-value-19": {"editor": "value", "label": "振幅", "row": 19, "column": "振幅"}, "series-7369676e616c": {"editor": "seriesColor", "label": "振幅 颜色", "path": ["colors", "signal"], "fallback": "#8266A1"}, "legend-label-7369676e616c": {"editor": "seriesLabel", "label": "图例文字", "path": ["legendLabels", "signal"], "fallback": "振幅"}}, "settings":{"legend.visible":true,"grid.visible":true,"figure.width":7.8,"figure.height":4.1,"figure.fontSize":10,"figure.fontFamily":"DejaVu Sans"},"seriesColors":[{"key":"signal","label":"振幅","color":"#8266A1"}]}</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 295.2 
+L 561.6 295.2 
+L 561.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 46.093209 258.588041 
+L 558.59976 258.588041 
+L 558.59976 42.646355 
+L 46.093209 42.646355 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="scale-x">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="69.388961" y="272.185698" transform="rotate(-0 69.388961 272.185698)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="130.693572" y="272.185698" transform="rotate(-0 130.693572 272.185698)">2.5</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="191.998184" y="272.185698" transform="rotate(-0 191.998184 272.185698)">5.0</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="253.302795" y="272.185698" transform="rotate(-0 253.302795 272.185698)">7.5</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="314.607407" y="272.185698" transform="rotate(-0 314.607407 272.185698)">10.0</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="375.912018" y="272.185698" transform="rotate(-0 375.912018 272.185698)">12.5</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="437.216629" y="272.185698" transform="rotate(-0 437.216629 272.185698)">15.0</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="498.521241" y="272.185698" transform="rotate(-0 498.521241 272.185698)">17.5</text>
+     </g>
+    </g>
+    <g id="x-axis-title">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #415550" x="302.346484" y="289.797416" transform="rotate(-0 302.346484 289.797416)">采样序号</text>
+    </g>
+   </g>
+   <g id="scale-y">
+    <g id="ytick_1">
+     <g id="line2d_9">
+      <path d="M 46.093209 237.451166 
+L 558.59976 237.451166 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="40.093209" y="241.249994" transform="rotate(-0 40.093209 241.249994)">-0.5</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_11">
+      <path d="M 46.093209 200.45331 
+L 558.59976 200.45331 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="40.093209" y="204.252138" transform="rotate(-0 40.093209 204.252138)">0.0</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13">
+      <path d="M 46.093209 163.455454 
+L 558.59976 163.455454 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="40.093209" y="167.254282" transform="rotate(-0 40.093209 167.254282)">0.5</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_15">
+      <path d="M 46.093209 126.457598 
+L 558.59976 126.457598 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="40.093209" y="130.256426" transform="rotate(-0 40.093209 130.256426)">1.0</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17">
+      <path d="M 46.093209 89.459742 
+L 558.59976 89.459742 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="40.093209" y="93.25857" transform="rotate(-0 40.093209 93.25857)">1.5</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_19">
+      <path d="M 46.093209 52.461886 
+L 558.59976 52.461886 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20"/>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="40.093209" y="56.260714" transform="rotate(-0 40.093209 56.260714)">2.0</text>
+     </g>
+    </g>
+    <g id="y-axis-title">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #415550" x="11.179927" y="150.617198" transform="rotate(-90 11.179927 150.617198)">振幅</text>
+    </g>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 69.388961 200.45331 
+L 69.388961 52.461886 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 93.910806 200.45331 
+L 93.910806 144.290565 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 118.43265 200.45331 
+L 118.43265 177.736626 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 142.954495 200.45331 
+L 142.954495 213.550551 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 167.476339 200.45331 
+L 167.476339 239.523046 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 191.998184 200.45331 
+L 191.998184 248.77251 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 216.520028 200.45331 
+L 216.520028 240.706977 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 241.041873 200.45331 
+L 241.041873 220.728135 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 265.563718 200.45331 
+L 265.563718 197.123503 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 290.085562 200.45331 
+L 290.085562 178.254596 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 314.607407 200.45331 
+L 314.607407 169.597098 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 339.129251 200.45331 
+L 339.129251 172.334939 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 363.651096 200.45331 
+L 363.651096 183.878271 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 388.17294 200.45331 
+L 388.17294 199.121387 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 412.694785 200.45331 
+L 412.694785 212.440615 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 437.216629 200.45331 
+L 437.216629 219.766191 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 461.738474 200.45331 
+L 461.738474 219.692195 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 486.260319 200.45331 
+L 486.260319 213.254568 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 510.782163 200.45331 
+L 510.782163 203.635126 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    <path d="M 535.304008 200.45331 
+L 535.304008 194.459657 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_21"/>
+   <g id="line2d_22">
+    <path d="M 69.388961 200.45331 
+L 535.304008 200.45331 
+" clip-path="url(#pfc2ce78ac2)" style="fill: none; stroke: #6d7975; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 46.093209 258.588041 
+L 558.59976 258.588041 
+" style="fill: none; stroke: #bfcbc5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="data-value-0">
+    <defs>
+     <path id="md3ecca04f4" d="M 0 2.25 
+C 0.596707 2.25 1.169055 2.012926 1.59099 1.59099 
+C 2.012926 1.169055 2.25 0.596707 2.25 0 
+C 2.25 -0.596707 2.012926 -1.169055 1.59099 -1.59099 
+C 1.169055 -2.012926 0.596707 -2.25 0 -2.25 
+C -0.596707 -2.25 -1.169055 -2.012926 -1.59099 -1.59099 
+C -2.012926 -1.169055 -2.25 -0.596707 -2.25 0 
+C -2.25 0.596707 -2.012926 1.169055 -1.59099 1.59099 
+C -1.169055 2.012926 -0.596707 2.25 0 2.25 
+z
+" style="stroke: #8266a1"/>
+    </defs>
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="69.388961" y="52.461886" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-1">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="93.910806" y="144.290565" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-2">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="118.43265" y="177.736626" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-3">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="142.954495" y="213.550551" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-4">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="167.476339" y="239.523046" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-5">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="191.998184" y="248.77251" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-6">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="216.520028" y="240.706977" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-7">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="241.041873" y="220.728135" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-8">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="265.563718" y="197.123503" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-9">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="290.085562" y="178.254596" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-10">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="314.607407" y="169.597098" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-11">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="339.129251" y="172.334939" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-12">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="363.651096" y="183.878271" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-13">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="388.17294" y="199.121387" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-14">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="412.694785" y="212.440615" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-15">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="437.216629" y="219.766191" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-16">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="461.738474" y="219.692195" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-17">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="486.260319" y="213.254568" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-18">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="510.782163" y="203.635126" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="data-value-19">
+    <g clip-path="url(#pfc2ce78ac2)">
+     <use xlink:href="#md3ecca04f4" x="535.304008" y="194.459657" style="fill: #8266a1; stroke: #8266a1"/>
+    </g>
+   </g>
+   <g id="chart-title">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: start; fill: #23332f" x="46.093209" y="16.211603" transform="rotate(-0 46.093209 16.211603)">离散信号的采样振幅</text>
+   </g>
+   <g id="legend_1">
+    <g id="series-7369676e616c">
+     <path d="M 49.693209 33.734245 
+L 67.693209 33.734245 
+" style="fill: none; stroke: #8266a1; stroke-width: 1.5"/>
+    </g>
+    <g id="legend-label-7369676e616c">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: start; fill: #23332f" x="74.893209" y="36.884245" transform="rotate(-0 74.893209 36.884245)">振幅</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfc2ce78ac2">
+   <rect x="46.093209" y="42.646355" width="512.506551" height="215.941687"/>
+  </clipPath>
+ </defs>
+</svg>

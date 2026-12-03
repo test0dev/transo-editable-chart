@@ -1,0 +1,8 @@
+.chart-download{position:relative;flex:none;anchor-scope:--chart-download}
+.chart-download-trigger{anchor-name:--chart-download;display:flex;align-items:center;gap:7px;padding:5px 10px;min-height:32px;white-space:nowrap;font-size:12px;font-weight:600}
+.chart-download-menu{position:fixed;position-anchor:--chart-download;inset:auto;top:anchor(bottom);right:anchor(right);margin:4px 0 0;min-width:112px;padding:4px;border:1px solid var(--edge);border-radius:8px;background:var(--surface);color:var(--ink);box-shadow:0 4px 14px rgb(0 0 0 / 12%)}
+.chart-download-menu button{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%;padding:6px 8px;border:0;border-radius:4px;font-size:13px;background:transparent}
+.chart-download-menu button svg{color:var(--muted)}
+.chart-download-menu button:enabled:hover,.chart-download-menu button:focus-visible{background:var(--hover);color:var(--ink)}
+.chart-download-menu button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.chart-download>.error{position:absolute;right:0;top:100%;width:min(280px,75vw);margin:5px 0 0;padding:8px 10px;border:1px solid var(--edge);border-radius:6px;background:var(--surface);z-index:2}

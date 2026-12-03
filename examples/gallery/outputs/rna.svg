@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="561.6pt" height="288pt" viewBox="0 0 561.6 288" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:description>{"dataSha256": "991b0bf6ab83f1566e5e6415fdd1b59b06aed1dc8567bca45dca8ceca5745714", "targets": {"chart-title": {"editor": "title", "label": "图标题", "path": ["title"]}, "x-axis-title": {"editor": "axisTitle", "label": "X 轴标题", "path": ["axes", "x", "title"], "fallback": "样本"}, "y-axis-title": {"editor": "axisTitle", "label": "Y 轴标题", "path": ["axes", "y", "title"], "fallback": "浓度 (ng/µL)"}, "scale-y": {"editor": "scale", "label": "Y 轴刻度", "axis": "y"}, "data-value-0": {"editor": "value", "label": "浓度 (ng/µL)", "row": 0, "column": "浓度 (ng/µL)"}, "bar-0": {"editor": "seriesColor", "label": "柱子颜色", "path": ["colors", "bars"], "fallback": "#2da5cd"}, "data-value-1": {"editor": "value", "label": "浓度 (ng/µL)", "row": 1, "column": "浓度 (ng/µL)"}, "bar-1": {"editor": "seriesColor", "label": "柱子颜色", "path": ["colors", "bars"], "fallback": "#2da5cd"}, "data-value-2": {"editor": "value", "label": "浓度 (ng/µL)", "row": 2, "column": "浓度 (ng/µL)"}, "bar-2": {"editor": "seriesColor", "label": "柱子颜色", "path": ["colors", "bars"], "fallback": "#2da5cd"}, "data-value-3": {"editor": "value", "label": "浓度 (ng/µL)", "row": 3, "column": "浓度 (ng/µL)"}, "bar-3": {"editor": "seriesColor", "label": "柱子颜色", "path": ["colors", "bars"], "fallback": "#2da5cd"}, "data-value-4": {"editor": "value", "label": "浓度 (ng/µL)", "row": 4, "column": "浓度 (ng/µL)"}, "bar-4": {"editor": "seriesColor", "label": "柱子颜色", "path": ["colors", "bars"], "fallback": "#2da5cd"}, "data-value-5": {"editor": "value", "label": "浓度 (ng/µL)", "row": 5, "column": "浓度 (ng/µL)"}, "bar-5": {"editor": "seriesColor", "label": "柱子颜色", "path": ["colors", "bars"], "fallback": "#2da5cd"}, "tick-x-0": {"editor": "categoryLabel", "label": "类别刻度", "path": ["aliases", "样本", "RNA-01"], "fallback": "RNA-01"}, "tick-x-1": {"editor": "categoryLabel", "label": "类别刻度", "path": ["aliases", "样本", "RNA-02"], "fallback": "RNA-02"}, "tick-x-2": {"editor": "categoryLabel", "label": "类别刻度", "path": ["aliases", "样本", "RNA-03"], "fallback": "RNA-03"}, "tick-x-3": {"editor": "categoryLabel", "label": "类别刻度", "path": ["aliases", "样本", "RNA-04"], "fallback": "RNA-04"}, "tick-x-4": {"editor": "categoryLabel", "label": "类别刻度", "path": ["aliases", "样本", "RNA-05"], "fallback": "RNA-05"}, "tick-x-5": {"editor": "categoryLabel", "label": "类别刻度", "path": ["aliases", "样本", "RNA-06"], "fallback": "RNA-06"}, "series-62617273": {"editor": "seriesColor", "label": "柱子颜色", "path": ["colors", "bars"], "fallback": "#2da5cd"}, "legend-label-62617273": {"editor": "seriesLabel", "label": "图例文字", "path": ["legendLabels", "bars"], "fallback": "浓度 (ng/µL)"}}, "settings": {"bar.width": 0.58, "legend.visible": true, "grid.visible": true, "figure.width": 7.8, "figure.height": 4.0, "figure.fontSize": 10, "figure.fontFamily": "DejaVu Serif"}, "seriesColors": [{"key": "bars", "label": "浓度 (ng/µL)", "color": "#2da5cd"}]}</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 288 
+L 561.6 288 
+L 561.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 38.403365 252.64351 
+L 558.59976 252.64351 
+L 558.59976 41.105203 
+L 38.403365 41.105203 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="tick-x-0">
+      <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #425651" x="86.626198" y="266.241947" transform="rotate(-0 86.626198 266.241947)">RNA-01</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="tick-x-1">
+      <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #425651" x="171.376344" y="266.241947" transform="rotate(-0 171.376344 266.241947)">RNA-023</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="tick-x-2">
+      <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #425651" x="256.12649" y="266.241947" transform="rotate(-0 256.12649 266.241947)">RNA-03</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="tick-x-3">
+      <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #425651" x="340.876635" y="266.241947" transform="rotate(-0 340.876635 266.241947)">RNA-04</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="tick-x-4">
+      <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #425651" x="425.626781" y="266.241947" transform="rotate(-0 425.626781 266.241947)">RNA-05</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="tick-x-5">
+      <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #425651" x="510.376927" y="266.241947" transform="rotate(-0 510.376927 266.241947)">RNA-06</text>
+     </g>
+    </g>
+    <g id="x-axis-title">
+     <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #415550" x="298.501563" y="282.920073" transform="rotate(-0 298.501563 282.920073)">111</text>
+    </g>
+   </g>
+   <g id="scale-y">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <path d="M 38.403365 252.64351 
+L 558.59976 252.64351 
+" clip-path="url(#pa0787b3a51)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: end; fill: #425651" x="32.403365" y="256.442729" transform="rotate(-0 32.403365 256.442729)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <path d="M 38.403365 225.746665 
+L 558.59976 225.746665 
+" clip-path="url(#pa0787b3a51)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: end; fill: #425651" x="32.403365" y="229.545884" transform="rotate(-0 32.403365 229.545884)">10</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <path d="M 38.403365 198.84982 
+L 558.59976 198.84982 
+" clip-path="url(#pa0787b3a51)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: end; fill: #425651" x="32.403365" y="202.649039" transform="rotate(-0 32.403365 202.649039)">20</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13">
+      <path d="M 38.403365 171.952975 
+L 558.59976 171.952975 
+" clip-path="url(#pa0787b3a51)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: end; fill: #425651" x="32.403365" y="175.752194" transform="rotate(-0 32.403365 175.752194)">30</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15">
+      <path d="M 38.403365 145.05613 
+L 558.59976 145.05613 
+" clip-path="url(#pa0787b3a51)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: end; fill: #425651" x="32.403365" y="148.855349" transform="rotate(-0 32.403365 148.855349)">40</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_17">
+      <path d="M 38.403365 118.159285 
+L 558.59976 118.159285 
+" clip-path="url(#pa0787b3a51)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: end; fill: #425651" x="32.403365" y="121.958504" transform="rotate(-0 32.403365 121.958504)">50</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_19">
+      <path d="M 38.403365 91.26244 
+L 558.59976 91.26244 
+" clip-path="url(#pa0787b3a51)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: end; fill: #425651" x="32.403365" y="95.061659" transform="rotate(-0 32.403365 95.061659)">60</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_21">
+      <path d="M 38.403365 64.365595 
+L 558.59976 64.365595 
+" clip-path="url(#pa0787b3a51)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: end; fill: #425651" x="32.403365" y="68.164814" transform="rotate(-0 32.403365 68.164814)">70</text>
+     </g>
+    </g>
+    <g id="y-axis-title">
+     <text style="font-size: 10px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #415550" x="10.598677" y="146.874357" transform="rotate(-90 10.598677 146.874357)">打算打</text>
+    </g>
+   </g>
+   <g id="bar-0">
+    <path d="M 62.048656 252.64351 
+L 111.20374 252.64351 
+L 111.20374 188.091082 
+L 62.048656 188.091082 
+z
+" clip-path="url(#pa0787b3a51)" style="fill: #2da5cd"/>
+   </g>
+   <g id="bar-1">
+    <path d="M 146.798801 252.64351 
+L 195.953886 252.64351 
+L 195.953886 95.565935 
+L 146.798801 95.565935 
+z
+" clip-path="url(#pa0787b3a51)" style="fill: #2da5cd"/>
+   </g>
+   <g id="bar-2">
+    <path d="M 231.548947 252.64351 
+L 280.704032 252.64351 
+L 280.704032 157.966616 
+L 231.548947 157.966616 
+z
+" clip-path="url(#pa0787b3a51)" style="fill: #2da5cd"/>
+   </g>
+   <g id="bar-3">
+    <path d="M 316.299093 252.64351 
+L 365.454178 252.64351 
+L 365.454178 70.282901 
+L 316.299093 70.282901 
+z
+" clip-path="url(#pa0787b3a51)" style="fill: #2da5cd"/>
+   </g>
+   <g id="bar-4">
+    <path d="M 401.049239 252.64351 
+L 450.204324 252.64351 
+L 450.204324 114.662695 
+L 401.049239 114.662695 
+z
+" clip-path="url(#pa0787b3a51)" style="fill: #2da5cd"/>
+   </g>
+   <g id="bar-5">
+    <path d="M 485.799385 252.64351 
+L 534.954469 252.64351 
+L 534.954469 163.883921 
+L 485.799385 163.883921 
+z
+" clip-path="url(#pa0787b3a51)" style="fill: #2da5cd"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 38.403365 252.64351 
+L 558.59976 252.64351 
+" style="fill: none; stroke: #bfcbc5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="data-value-0">
+    <text style="font-size: 9px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #23332f" x="86.626198" y="182.219363" transform="rotate(-0 86.626198 182.219363)">24</text>
+   </g>
+   <g id="data-value-1">
+    <text style="font-size: 9px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #23332f" x="171.376344" y="89.694216" transform="rotate(-0 171.376344 89.694216)">58.4</text>
+   </g>
+   <g id="data-value-2">
+    <text style="font-size: 9px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #23332f" x="256.12649" y="152.094897" transform="rotate(-0 256.12649 152.094897)">35.2</text>
+   </g>
+   <g id="data-value-3">
+    <text style="font-size: 9px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #23332f" x="340.876635" y="64.411182" transform="rotate(-0 340.876635 64.411182)">67.8</text>
+   </g>
+   <g id="data-value-4">
+    <text style="font-size: 9px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #23332f" x="425.626781" y="108.790976" transform="rotate(-0 425.626781 108.790976)">51.3</text>
+   </g>
+   <g id="data-value-5">
+    <text style="font-size: 9px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #23332f" x="510.376927" y="158.012203" transform="rotate(-0 510.376927 158.012203)">33</text>
+   </g>
+   <g id="chart-title">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Serif'; text-anchor: start; fill: #23332f" x="38.403365" y="15.066756" transform="rotate(-0 38.403365 15.066756)">样本 RNA 浓度</text>
+   </g>
+   <g id="legend_1">
+    <g id="series-62617273">
+     <path d="M 42.003365 35.505516 
+L 60.003365 35.505516 
+L 60.003365 29.205516 
+L 42.003365 29.205516 
+z
+" style="fill: #2da5cd"/>
+    </g>
+    <g id="legend-label-62617273">
+     <text style="font-size: 9px; font-family: 'DejaVu Serif'; text-anchor: start; fill: #23332f" x="67.203365" y="35.505516" transform="rotate(-0 67.203365 35.505516)">浓度 (ng/µL)</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa0787b3a51">
+   <rect x="38.403365" y="41.105203" width="520.196395" height="211.538307"/>
+  </clipPath>
+ </defs>
+</svg>

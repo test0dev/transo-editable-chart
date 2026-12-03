@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ChartSchema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "description",
+    "currentDataset",
+    "chart"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "currentDataset": {
+      "$ref": "#/$defs/Name"
+    },
+    "chart": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "$ref": "#/$defs/Name"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/ChartItemSchema"
+      }
+    }
+  },
+  "$defs": {
+    "Name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "ChartItemSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "outputs",
+        "style",
+        "createdAt",
+        "updatedAt"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^dataset/.+\\.(csv|json)$"
+        },
+        "scripts": {
+          "type": "string",
+          "pattern": "^scripts/.+\\.py$"
+        },
+        "outputs": {
+          "type": "string",
+          "pattern": "^outputs/.+\\.svg$"
+        },
+        "style": {
+          "$ref": "#/$defs/StyleSchema"
+        },
+        "createdAt": {
+          "$ref": "#/$defs/Timestamp"
+        },
+        "updatedAt": {
+          "$ref": "#/$defs/Timestamp"
+        }
+      }
+    },
+    "StyleSchema": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

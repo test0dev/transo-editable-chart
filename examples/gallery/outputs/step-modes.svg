@@ -1,0 +1,560 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="561.6pt" height="295.2pt" viewBox="0 0 561.6 295.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:description>{"dataSha256": "807114b38d3f24ea8b55a35e26152d273c3d281e034c50fc76b2cd7c21e40111", "targets": {"chart-title": {"editor": "title", "label": "图标题", "path": ["title"]}, "x-axis-title": {"editor": "axisTitle", "label": "X 轴标题", "path": ["axes", "x", "title"], "fallback": "采样序号"}, "scale-x": {"editor": "scale", "label": "X 轴刻度", "axis": "x"}, "y-axis-title": {"editor": "axisTitle", "label": "Y 轴标题", "path": ["axes", "y", "title"], "fallback": "信号（已错位）"}, "scale-y": {"editor": "scale", "label": "Y 轴刻度", "axis": "y"}, "data-value-0": {"editor": "value", "label": "信号（已错位）", "row": 0, "column": "信号（已错位）"}, "data-value-1": {"editor": "value", "label": "信号（已错位）", "row": 1, "column": "信号（已错位）"}, "data-value-2": {"editor": "value", "label": "信号（已错位）", "row": 2, "column": "信号（已错位）"}, "data-value-3": {"editor": "value", "label": "信号（已错位）", "row": 3, "column": "信号（已错位）"}, "data-value-4": {"editor": "value", "label": "信号（已错位）", "row": 4, "column": "信号（已错位）"}, "data-value-5": {"editor": "value", "label": "信号（已错位）", "row": 5, "column": "信号（已错位）"}, "data-value-6": {"editor": "value", "label": "信号（已错位）", "row": 6, "column": "信号（已错位）"}, "data-value-7": {"editor": "value", "label": "信号（已错位）", "row": 7, "column": "信号（已错位）"}, "data-value-8": {"editor": "value", "label": "信号（已错位）", "row": 8, "column": "信号（已错位）"}, "data-value-9": {"editor": "value", "label": "信号（已错位）", "row": 9, "column": "信号（已错位）"}, "data-value-10": {"editor": "value", "label": "信号（已错位）", "row": 10, "column": "信号（已错位）"}, "data-value-11": {"editor": "value", "label": "信号（已错位）", "row": 11, "column": "信号（已错位）"}, "data-value-12": {"editor": "value", "label": "信号（已错位）", "row": 12, "column": "信号（已错位）"}, "data-value-13": {"editor": "value", "label": "信号（已错位）", "row": 13, "column": "信号（已错位）"}, "data-value-14": {"editor": "value", "label": "信号（已错位）", "row": 14, "column": "信号（已错位）"}, "data-value-15": {"editor": "value", "label": "信号（已错位）", "row": 15, "column": "信号（已错位）"}, "data-value-16": {"editor": "value", "label": "信号（已错位）", "row": 16, "column": "信号（已错位）"}, "data-value-17": {"editor": "value", "label": "信号（已错位）", "row": 17, "column": "信号（已错位）"}, "data-value-18": {"editor": "value", "label": "信号（已错位）", "row": 18, "column": "信号（已错位）"}, "data-value-19": {"editor": "value", "label": "信号（已错位）", "row": 19, "column": "信号（已错位）"}, "data-value-20": {"editor": "value", "label": "信号（已错位）", "row": 20, "column": "信号（已错位）"}, "data-value-21": {"editor": "value", "label": "信号（已错位）", "row": 21, "column": "信号（已错位）"}, "data-value-22": {"editor": "value", "label": "信号（已错位）", "row": 22, "column": "信号（已错位）"}, "data-value-23": {"editor": "value", "label": "信号（已错位）", "row": 23, "column": "信号（已错位）"}, "data-value-24": {"editor": "value", "label": "信号（已错位）", "row": 24, "column": "信号（已错位）"}, "data-value-25": {"editor": "value", "label": "信号（已错位）", "row": 25, "column": "信号（已错位）"}, "data-value-26": {"editor": "value", "label": "信号（已错位）", "row": 26, "column": "信号（已错位）"}, "data-value-27": {"editor": "value", "label": "信号（已错位）", "row": 27, "column": "信号（已错位）"}, "data-value-28": {"editor": "value", "label": "信号（已错位）", "row": 28, "column": "信号（已错位）"}, "data-value-29": {"editor": "value", "label": "信号（已错位）", "row": 29, "column": "信号（已错位）"}, "data-value-30": {"editor": "value", "label": "信号（已错位）", "row": 30, "column": "信号（已错位）"}, "data-value-31": {"editor": "value", "label": "信号（已错位）", "row": 31, "column": "信号（已错位）"}, "data-value-32": {"editor": "value", "label": "信号（已错位）", "row": 32, "column": "信号（已错位）"}, "data-value-33": {"editor": "value", "label": "信号（已错位）", "row": 33, "column": "信号（已错位）"}, "data-value-34": {"editor": "value", "label": "信号（已错位）", "row": 34, "column": "信号（已错位）"}, "data-value-35": {"editor": "value", "label": "信号（已错位）", "row": 35, "column": "信号（已错位）"}, "data-value-36": {"editor": "value", "label": "信号（已错位）", "row": 36, "column": "信号（已错位）"}, "data-value-37": {"editor": "value", "label": "信号（已错位）", "row": 37, "column": "信号（已错位）"}, "data-value-38": {"editor": "value", "label": "信号（已错位）", "row": 38, "column": "信号（已错位）"}, "data-value-39": {"editor": "value", "label": "信号（已错位）", "row": 39, "column": "信号（已错位）"}, "data-value-40": {"editor": "value", "label": "信号（已错位）", "row": 40, "column": "信号（已错位）"}, "data-value-41": {"editor": "value", "label": "信号（已错位）", "row": 41, "column": "信号（已错位）"}, "series-707265": {"editor": "seriesColor", "label": "pre 颜色", "path": ["colors", "pre"], "fallback": "#477C9F"}, "series-6d6964": {"editor": "seriesColor", "label": "mid 颜色", "path": ["colors", "mid"], "fallback": "#297C72"}, "series-706f7374": {"editor": "seriesColor", "label": "post 颜色", "path": ["colors", "post"], "fallback": "#D88348"}, "legend-label-707265": {"editor": "seriesLabel", "label": "图例文字", "path": ["legendLabels", "pre"], "fallback": "pre"}, "legend-label-6d6964": {"editor": "seriesLabel", "label": "图例文字", "path": ["legendLabels", "mid"], "fallback": "mid"}, "legend-label-706f7374": {"editor": "seriesLabel", "label": "图例文字", "path": ["legendLabels", "post"], "fallback": "post"}}, "settings":{"line.width":2,"line.style":"-","line.marker":"none","legend.visible":true,"grid.visible":true,"figure.width":7.8,"figure.height":4.1,"figure.fontSize":10,"figure.fontFamily":"DejaVu Sans"},"seriesColors":[{"key":"pre","label":"pre","color":"#477C9F"},{"key":"mid","label":"mid","color":"#297C72"},{"key":"post","label":"post","color":"#D88348"}]}</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 295.2 
+L 561.6 295.2 
+L 561.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 39.397896 258.588041 
+L 558.59976 258.588041 
+L 558.59976 42.573555 
+L 39.397896 42.573555 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="scale-x">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="62.997981" y="272.185698" transform="rotate(-0 62.997981 272.185698)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="135.613626" y="272.185698" transform="rotate(-0 135.613626 272.185698)">2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="208.229272" y="272.185698" transform="rotate(-0 208.229272 272.185698)">4</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="280.844917" y="272.185698" transform="rotate(-0 280.844917 272.185698)">6</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="353.460562" y="272.185698" transform="rotate(-0 353.460562 272.185698)">8</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="426.076207" y="272.185698" transform="rotate(-0 426.076207 272.185698)">10</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="498.691853" y="272.185698" transform="rotate(-0 498.691853 272.185698)">12</text>
+     </g>
+    </g>
+    <g id="x-axis-title">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #415550" x="298.998828" y="289.797416" transform="rotate(-0 298.998828 289.797416)">采样序号</text>
+    </g>
+   </g>
+   <g id="scale-y">
+    <g id="ytick_1">
+     <g id="line2d_8">
+      <path d="M 39.397896 235.026338 
+L 558.59976 235.026338 
+" clip-path="url(#p598dcce22b)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="33.397896" y="238.825166" transform="rotate(-0 33.397896 238.825166)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10">
+      <path d="M 39.397896 206.922322 
+L 558.59976 206.922322 
+" clip-path="url(#p598dcce22b)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="33.397896" y="210.721151" transform="rotate(-0 33.397896 210.721151)">2</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_12">
+      <path d="M 39.397896 178.818307 
+L 558.59976 178.818307 
+" clip-path="url(#p598dcce22b)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13"/>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="33.397896" y="182.617135" transform="rotate(-0 33.397896 182.617135)">4</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14">
+      <path d="M 39.397896 150.714292 
+L 558.59976 150.714292 
+" clip-path="url(#p598dcce22b)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15"/>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="33.397896" y="154.51312" transform="rotate(-0 33.397896 154.51312)">6</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_16">
+      <path d="M 39.397896 122.610277 
+L 558.59976 122.610277 
+" clip-path="url(#p598dcce22b)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17"/>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="33.397896" y="126.409105" transform="rotate(-0 33.397896 126.409105)">8</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_18">
+      <path d="M 39.397896 94.506262 
+L 558.59976 94.506262 
+" clip-path="url(#p598dcce22b)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19"/>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="33.397896" y="98.30509" transform="rotate(-0 33.397896 98.30509)">10</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_20">
+      <path d="M 39.397896 66.402247 
+L 558.59976 66.402247 
+" clip-path="url(#p598dcce22b)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21"/>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="33.397896" y="70.201075" transform="rotate(-0 33.397896 70.201075)">12</text>
+     </g>
+    </g>
+    <g id="y-axis-title">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #415550" x="11.270553" y="150.580798" transform="rotate(-90 11.270553 150.580798)">信号（已错位）</text>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <path d="M 62.997981 206.922322 
+L 62.997981 200.191411 
+L 99.305804 200.191411 
+L 99.305804 195.104584 
+L 135.613626 195.104584 
+L 135.613626 52.392395 
+L 171.921449 52.392395 
+L 171.921449 194.149047 
+L 208.229272 194.149047 
+L 208.229272 198.519222 
+L 244.537094 198.519222 
+L 244.537094 204.940989 
+L 280.844917 204.940989 
+L 280.844917 211.854577 
+L 317.152739 211.854577 
+L 317.152739 217.559692 
+L 353.460562 217.559692 
+L 353.460562 220.665186 
+L 389.768385 220.665186 
+L 389.768385 220.398198 
+L 426.076207 220.398198 
+L 426.076207 216.84304 
+L 462.38403 216.84304 
+L 462.38403 210.842832 
+L 498.691853 210.842832 
+L 498.691853 203.901141 
+L 534.999675 203.901141 
+" clip-path="url(#p598dcce22b)" style="fill: none; stroke: #477c9f; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 62.997981 220.97433 
+L 81.151892 220.97433 
+L 81.151892 214.243418 
+L 117.459715 214.243418 
+L 117.459715 209.156592 
+L 153.767538 209.156592 
+L 153.767538 206.964478 
+L 190.07536 206.964478 
+L 190.07536 208.201055 
+L 226.383183 208.201055 
+L 226.383183 212.571229 
+L 262.691005 212.571229 
+L 262.691005 218.992997 
+L 298.998828 218.992997 
+L 298.998828 225.906585 
+L 335.306651 225.906585 
+L 335.306651 231.6117 
+L 371.614473 231.6117 
+L 371.614473 234.717193 
+L 407.922296 234.717193 
+L 407.922296 234.450205 
+L 444.230119 234.450205 
+L 444.230119 230.895047 
+L 480.537941 230.895047 
+L 480.537941 224.89484 
+L 516.845764 224.89484 
+L 516.845764 217.953148 
+L 534.999675 217.953148 
+" clip-path="url(#p598dcce22b)" style="fill: none; stroke: #297c72; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 62.997981 235.026338 
+L 99.305804 235.026338 
+L 99.305804 228.295426 
+L 135.613626 228.295426 
+L 135.613626 223.208599 
+L 171.921449 223.208599 
+L 171.921449 221.016486 
+L 208.229272 221.016486 
+L 208.229272 222.253063 
+L 244.537094 222.253063 
+L 244.537094 226.623237 
+L 280.844917 226.623237 
+L 280.844917 233.045004 
+L 317.152739 233.045004 
+L 317.152739 239.958592 
+L 353.460562 239.958592 
+L 353.460562 245.663707 
+L 389.768385 245.663707 
+L 389.768385 248.769201 
+L 426.076207 248.769201 
+L 426.076207 248.502213 
+L 462.38403 248.502213 
+L 462.38403 244.947055 
+L 498.691853 244.947055 
+L 498.691853 238.946848 
+L 534.999675 238.946848 
+L 534.999675 232.005156 
+" clip-path="url(#p598dcce22b)" style="fill: none; stroke: #d88348; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 39.397896 258.588041 
+L 558.59976 258.588041 
+" style="fill: none; stroke: #bfcbc5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="data-value-0">
+    <defs>
+     <path id="m24b3b60f54" d="M 0 2.25 
+C 0.596707 2.25 1.169055 2.012926 1.59099 1.59099 
+C 2.012926 1.169055 2.25 0.596707 2.25 0 
+C 2.25 -0.596707 2.012926 -1.169055 1.59099 -1.59099 
+C 1.169055 -2.012926 0.596707 -2.25 0 -2.25 
+C -0.596707 -2.25 -1.169055 -2.012926 -1.59099 -1.59099 
+C -2.012926 -1.169055 -2.25 -0.596707 -2.25 0 
+C -2.25 0.596707 -2.012926 1.169055 -1.59099 1.59099 
+C -1.169055 2.012926 -0.596707 2.25 0 2.25 
+z
+" style="stroke: #477c9f"/>
+    </defs>
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m24b3b60f54" x="62.997981" y="206.922322" style="fill: #477c9f; stroke: #477c9f"/>
+    </g>
+   </g>
+   <g id="data-value-1">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m24b3b60f54" x="99.305804" y="200.191411" style="fill: #477c9f; stroke: #477c9f"/>
+    </g>
+   </g>
+   <g id="data-value-2">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m24b3b60f54" x="135.613626" y="195.104584" style="fill: #477c9f; stroke: #477c9f"/>
+    </g>
+   </g>
+   <g id="data-value-3">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m24b3b60f54" x="171.921449" y="52.392395" style="fill: #477c9f; stroke: #477c9f"/>
+    </g>
+   </g>
+   <g id="data-value-4">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m24b3b60f54" x="208.229272" y="194.149047" style="fill: #477c9f; stroke: #477c9f"/>
+    </g>
+   </g>
+   <g id="data-value-5">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m24b3b60f54" x="244.537094" y="198.519222" style="fill: #477c9f; stroke: #477c9f"/>
+    </g>
+   </g>
+   <g id="data-value-6">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m24b3b60f54" x="280.844917" y="204.940989" style="fill: #477c9f; stroke: #477c9f"/>
+    </g>
+   </g>
+   <g id="data-value-7">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m24b3b60f54" x="317.152739" y="211.854577" style="fill: #477c9f; stroke: #477c9f"/>
+    </g>
+   </g>
+   <g id="data-value-8">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m24b3b60f54" x="353.460562" y="217.559692" style="fill: #477c9f; stroke: #477c9f"/>
+    </g>
+   </g>
+   <g id="data-value-9">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m24b3b60f54" x="389.768385" y="220.665186" style="fill: #477c9f; stroke: #477c9f"/>
+    </g>
+   </g>
+   <g id="data-value-10">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m24b3b60f54" x="426.076207" y="220.398198" style="fill: #477c9f; stroke: #477c9f"/>
+    </g>
+   </g>
+   <g id="data-value-11">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m24b3b60f54" x="462.38403" y="216.84304" style="fill: #477c9f; stroke: #477c9f"/>
+    </g>
+   </g>
+   <g id="data-value-12">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m24b3b60f54" x="498.691853" y="210.842832" style="fill: #477c9f; stroke: #477c9f"/>
+    </g>
+   </g>
+   <g id="data-value-13">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m24b3b60f54" x="534.999675" y="203.901141" style="fill: #477c9f; stroke: #477c9f"/>
+    </g>
+   </g>
+   <g id="data-value-14">
+    <defs>
+     <path id="m995ade805e" d="M 0 2.25 
+C 0.596707 2.25 1.169055 2.012926 1.59099 1.59099 
+C 2.012926 1.169055 2.25 0.596707 2.25 0 
+C 2.25 -0.596707 2.012926 -1.169055 1.59099 -1.59099 
+C 1.169055 -2.012926 0.596707 -2.25 0 -2.25 
+C -0.596707 -2.25 -1.169055 -2.012926 -1.59099 -1.59099 
+C -2.012926 -1.169055 -2.25 -0.596707 -2.25 0 
+C -2.25 0.596707 -2.012926 1.169055 -1.59099 1.59099 
+C -1.169055 2.012926 -0.596707 2.25 0 2.25 
+z
+" style="stroke: #297c72"/>
+    </defs>
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m995ade805e" x="62.997981" y="220.97433" style="fill: #297c72; stroke: #297c72"/>
+    </g>
+   </g>
+   <g id="data-value-15">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m995ade805e" x="99.305804" y="214.243418" style="fill: #297c72; stroke: #297c72"/>
+    </g>
+   </g>
+   <g id="data-value-16">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m995ade805e" x="135.613626" y="209.156592" style="fill: #297c72; stroke: #297c72"/>
+    </g>
+   </g>
+   <g id="data-value-17">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m995ade805e" x="171.921449" y="206.964478" style="fill: #297c72; stroke: #297c72"/>
+    </g>
+   </g>
+   <g id="data-value-18">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m995ade805e" x="208.229272" y="208.201055" style="fill: #297c72; stroke: #297c72"/>
+    </g>
+   </g>
+   <g id="data-value-19">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m995ade805e" x="244.537094" y="212.571229" style="fill: #297c72; stroke: #297c72"/>
+    </g>
+   </g>
+   <g id="data-value-20">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m995ade805e" x="280.844917" y="218.992997" style="fill: #297c72; stroke: #297c72"/>
+    </g>
+   </g>
+   <g id="data-value-21">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m995ade805e" x="317.152739" y="225.906585" style="fill: #297c72; stroke: #297c72"/>
+    </g>
+   </g>
+   <g id="data-value-22">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m995ade805e" x="353.460562" y="231.6117" style="fill: #297c72; stroke: #297c72"/>
+    </g>
+   </g>
+   <g id="data-value-23">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m995ade805e" x="389.768385" y="234.717193" style="fill: #297c72; stroke: #297c72"/>
+    </g>
+   </g>
+   <g id="data-value-24">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m995ade805e" x="426.076207" y="234.450205" style="fill: #297c72; stroke: #297c72"/>
+    </g>
+   </g>
+   <g id="data-value-25">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m995ade805e" x="462.38403" y="230.895047" style="fill: #297c72; stroke: #297c72"/>
+    </g>
+   </g>
+   <g id="data-value-26">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m995ade805e" x="498.691853" y="224.89484" style="fill: #297c72; stroke: #297c72"/>
+    </g>
+   </g>
+   <g id="data-value-27">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#m995ade805e" x="534.999675" y="217.953148" style="fill: #297c72; stroke: #297c72"/>
+    </g>
+   </g>
+   <g id="data-value-28">
+    <defs>
+     <path id="mb23d18a08b" d="M 0 2.25 
+C 0.596707 2.25 1.169055 2.012926 1.59099 1.59099 
+C 2.012926 1.169055 2.25 0.596707 2.25 0 
+C 2.25 -0.596707 2.012926 -1.169055 1.59099 -1.59099 
+C 1.169055 -2.012926 0.596707 -2.25 0 -2.25 
+C -0.596707 -2.25 -1.169055 -2.012926 -1.59099 -1.59099 
+C -2.012926 -1.169055 -2.25 -0.596707 -2.25 0 
+C -2.25 0.596707 -2.012926 1.169055 -1.59099 1.59099 
+C -1.169055 2.012926 -0.596707 2.25 0 2.25 
+z
+" style="stroke: #d88348"/>
+    </defs>
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#mb23d18a08b" x="62.997981" y="235.026338" style="fill: #d88348; stroke: #d88348"/>
+    </g>
+   </g>
+   <g id="data-value-29">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#mb23d18a08b" x="99.305804" y="228.295426" style="fill: #d88348; stroke: #d88348"/>
+    </g>
+   </g>
+   <g id="data-value-30">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#mb23d18a08b" x="135.613626" y="223.208599" style="fill: #d88348; stroke: #d88348"/>
+    </g>
+   </g>
+   <g id="data-value-31">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#mb23d18a08b" x="171.921449" y="221.016486" style="fill: #d88348; stroke: #d88348"/>
+    </g>
+   </g>
+   <g id="data-value-32">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#mb23d18a08b" x="208.229272" y="222.253063" style="fill: #d88348; stroke: #d88348"/>
+    </g>
+   </g>
+   <g id="data-value-33">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#mb23d18a08b" x="244.537094" y="226.623237" style="fill: #d88348; stroke: #d88348"/>
+    </g>
+   </g>
+   <g id="data-value-34">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#mb23d18a08b" x="280.844917" y="233.045004" style="fill: #d88348; stroke: #d88348"/>
+    </g>
+   </g>
+   <g id="data-value-35">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#mb23d18a08b" x="317.152739" y="239.958592" style="fill: #d88348; stroke: #d88348"/>
+    </g>
+   </g>
+   <g id="data-value-36">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#mb23d18a08b" x="353.460562" y="245.663707" style="fill: #d88348; stroke: #d88348"/>
+    </g>
+   </g>
+   <g id="data-value-37">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#mb23d18a08b" x="389.768385" y="248.769201" style="fill: #d88348; stroke: #d88348"/>
+    </g>
+   </g>
+   <g id="data-value-38">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#mb23d18a08b" x="426.076207" y="248.502213" style="fill: #d88348; stroke: #d88348"/>
+    </g>
+   </g>
+   <g id="data-value-39">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#mb23d18a08b" x="462.38403" y="244.947055" style="fill: #d88348; stroke: #d88348"/>
+    </g>
+   </g>
+   <g id="data-value-40">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#mb23d18a08b" x="498.691853" y="238.946848" style="fill: #d88348; stroke: #d88348"/>
+    </g>
+   </g>
+   <g id="data-value-41">
+    <g clip-path="url(#p598dcce22b)">
+     <use xlink:href="#mb23d18a08b" x="534.999675" y="232.005156" style="fill: #d88348; stroke: #d88348"/>
+    </g>
+   </g>
+   <g id="chart-title">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: start; fill: #23332f" x="39.397896" y="16.132251" transform="rotate(-0 39.397896 16.132251)">同一组采样值的三种阶梯对齐方式</text>
+   </g>
+   <g id="legend_1">
+    <g id="series-707265">
+     <path d="M 42.997896 33.661445 
+L 42.997896 33.661445 
+L 51.997896 33.661445 
+L 51.997896 33.661445 
+L 60.997896 33.661445 
+" style="fill: none; stroke: #477c9f; stroke-width: 2; stroke-linecap: square"/>
+    </g>
+    <g id="legend-label-707265">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: start; fill: #23332f" x="68.197896" y="36.811445" transform="rotate(-0 68.197896 36.811445)">pre</text>
+    </g>
+    <g id="series-6d6964">
+     <path d="M 100.950865 33.661445 
+L 105.450865 33.661445 
+L 105.450865 33.661445 
+L 114.450865 33.661445 
+L 114.450865 33.661445 
+L 118.950865 33.661445 
+" style="fill: none; stroke: #297c72; stroke-width: 2; stroke-linecap: square"/>
+    </g>
+    <g id="legend-label-6d6964">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: start; fill: #23332f" x="126.150865" y="36.811445" transform="rotate(-0 126.150865 36.811445)">mid</text>
+    </g>
+    <g id="series-706f7374">
+     <path d="M 161.131334 33.661445 
+L 170.131334 33.661445 
+L 170.131334 33.661445 
+L 179.131334 33.661445 
+L 179.131334 33.661445 
+" style="fill: none; stroke: #d88348; stroke-width: 2; stroke-linecap: square"/>
+    </g>
+    <g id="legend-label-706f7374">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: start; fill: #23332f" x="186.331334" y="36.811445" transform="rotate(-0 186.331334 36.811445)">post</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p598dcce22b">
+   <rect x="39.397896" y="42.573555" width="519.201864" height="216.014487"/>
+  </clipPath>
+ </defs>
+</svg>

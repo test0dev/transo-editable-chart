@@ -1,0 +1,13 @@
+时间 (h),条件,批次,荧光强度 (AU),吸光度 (OD)
+0,Control,A,125,0.11
+0,Treated,B,13,0.12
+2,Control,A,19,0.16
+2,Treated,B,213,0.20
+6,Control,A,38,0.30
+6,Treated,B,61,0.47
+4,Control,A,28,0.23
+4,Treated,B,422,0.34
+8,Control,A,46,0.38
+8,Treated,B,78,0.61
+12,Control,A,51,0.46
+12,Treated,B,94,0.75

@@ -1,0 +1,23 @@
+.chart-settings-trigger{display:grid;place-items:center;padding:6px 8px}
+.chart-settings-overlay{position:fixed;inset:0;z-index:20;background:#0005}
+.chart-settings-drawer{position:fixed;inset:0 0 0 auto;z-index:21;display:flex;flex-direction:column;width:min(430px,100vw);height:100dvh;background:var(--surface);color:var(--ink);border-left:1px solid var(--edge);box-shadow:-8px 0 28px #0002}
+.chart-settings-heading{display:flex;align-items:center;justify-content:space-between;padding:20px 24px 8px}
+.chart-settings-heading h2{margin:0;font-size:19px}
+.chart-settings-heading button{padding:0 8px;font-size:23px;line-height:30px}
+.chart-settings-drawer>p{margin:0;padding:0 24px 16px;color:var(--muted);font-size:13px}
+.chart-settings-form{display:flex;flex-direction:column;flex:1;min-height:0}
+.chart-settings-scroll{flex:1;overflow:auto;padding:0 24px 12px}
+.chart-settings-scroll fieldset{margin:0 0 18px;padding:16px 0 0;border:0;border-top:1px solid var(--edge);min-width:0}
+.chart-settings-scroll legend{font-size:14px;font-weight:600;padding:0 9px 0 0}
+.chart-settings-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.chart-settings-fields label{display:flex;flex-direction:column;gap:5px;min-width:0;font-size:12px;color:var(--muted)}
+.chart-settings-fields input,.chart-settings-fields select{color:var(--ink);font-size:13px}
+.chart-settings-fields .chart-settings-check{flex-direction:row;align-items:center;gap:8px;grid-column:1/-1;color:var(--ink);font-size:13px}
+.chart-settings-check input{width:16px;height:16px;margin:0;accent-color:var(--accent)}
+.chart-settings-fields .chart-settings-color{flex-direction:row;align-items:center;justify-content:space-between;gap:10px;grid-column:1/-1;color:var(--ink)}
+.chart-settings-color input{width:38px;height:30px;padding:2px;cursor:pointer;flex:none}
+.chart-settings-footer{border-top:1px solid var(--edge);padding:14px 24px;background:var(--surface)}
+.chart-settings-footer>div{display:flex;justify-content:flex-end;gap:8px}
+.chart-settings-footer .error{margin:0 0 12px;overflow-wrap:anywhere}
+.chart-settings-footer button[type=submit]{background:var(--accent);border-color:var(--accent);color:var(--bgcolor)}
+@media(max-width:420px){.chart-settings-heading{padding-inline:18px}.chart-settings-drawer>p{padding-inline:18px}.chart-settings-scroll,.chart-settings-footer{padding-inline:18px}}

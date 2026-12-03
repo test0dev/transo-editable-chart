@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="561.6pt" height="295.2pt" viewBox="0 0 561.6 295.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:description>{"dataSha256": "f02f02b4197443f93ba94d445cf4154e671d65fdccbab5c6bdf716dd1bb54d49", "targets": {"chart-title": {"editor": "title", "label": "图标题", "path": ["title"]}, "x-axis-title": {"editor": "axisTitle", "label": "X 轴标题", "path": ["axes", "x", "title"], "fallback": "起点 (s)"}, "scale-x": {"editor": "scale", "label": "X 轴刻度", "axis": "x"}, "y-axis-title": {"editor": "axisTitle", "label": "Y 轴标题", "path": ["axes", "y", "title"], "fallback": "资源"}, "data-value-0": {"editor": "value", "label": "时长 (s)", "row": 0, "column": "时长 (s)"}, "data-value-1": {"editor": "value", "label": "时长 (s)", "row": 1, "column": "时长 (s)"}, "data-value-2": {"editor": "value", "label": "时长 (s)", "row": 2, "column": "时长 (s)"}, "data-value-3": {"editor": "value", "label": "时长 (s)", "row": 3, "column": "时长 (s)"}, "data-value-4": {"editor": "value", "label": "时长 (s)", "row": 4, "column": "时长 (s)"}, "data-value-5": {"editor": "value", "label": "时长 (s)", "row": 5, "column": "时长 (s)"}, "data-value-6": {"editor": "value", "label": "时长 (s)", "row": 6, "column": "时长 (s)"}, "data-value-7": {"editor": "value", "label": "时长 (s)", "row": 7, "column": "时长 (s)"}, "data-value-8": {"editor": "value", "label": "时长 (s)", "row": 8, "column": "时长 (s)"}, "data-value-9": {"editor": "value", "label": "时长 (s)", "row": 9, "column": "时长 (s)"}, "data-value-10": {"editor": "value", "label": "时长 (s)", "row": 10, "column": "时长 (s)"}, "tick-y-0": {"editor": "categoryLabel", "label": "类别刻度", "path": ["aliases", "资源", "CPU 1"], "fallback": "CPU 1"}, "tick-y-1": {"editor": "categoryLabel", "label": "类别刻度", "path": ["aliases", "资源", "CPU 2"], "fallback": "CPU 2"}, "tick-y-2": {"editor": "categoryLabel", "label": "类别刻度", "path": ["aliases", "资源", "Disk"], "fallback": "Disk"}, "tick-y-3": {"editor": "categoryLabel", "label": "类别刻度", "path": ["aliases", "资源", "CPU 4"], "fallback": "CPU 4"}, "series-4350552031": {"editor": "seriesColor", "label": "CPU 1 颜色", "path": ["colors", "CPU 1"], "fallback": "#297C72"}, "series-4350552032": {"editor": "seriesColor", "label": "CPU 2 颜色", "path": ["colors", "CPU 2"], "fallback": "#477C9F"}, "series-4469736b": {"editor": "seriesColor", "label": "Disk 颜色", "path": ["colors", "Disk"], "fallback": "#D88348"}, "series-4350552034": {"editor": "seriesColor", "label": "CPU 4 颜色", "path": ["colors", "CPU 4"], "fallback": "#8266A1"}, "legend-label-4350552031": {"editor": "seriesLabel", "label": "图例文字", "path": ["legendLabels", "CPU 1"], "fallback": "CPU 1"}, "legend-label-4350552032": {"editor": "seriesLabel", "label": "图例文字", "path": ["legendLabels", "CPU 2"], "fallback": "CPU 2"}, "legend-label-4469736b": {"editor": "seriesLabel", "label": "图例文字", "path": ["legendLabels", "Disk"], "fallback": "Disk"}, "legend-label-4350552034": {"editor": "seriesLabel", "label": "图例文字", "path": ["legendLabels", "CPU 4"], "fallback": "CPU 4"}}, "settings":{"legend.visible":true,"grid.visible":true,"figure.width":7.8,"figure.height":4.1,"figure.fontSize":10,"figure.fontFamily":"DejaVu Sans"},"seriesColors":[{"key":"CPU 1","label":"CPU 11","color":"#297C72"},{"key":"CPU 2","label":"CPU 2","color":"#477C9F"},{"key":"Disk","label":"Disk","color":"#D88348"},{"key":"CPU 4","label":"CPU 4","color":"#8266A1"}]}</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 295.2 
+L 561.6 295.2 
+L 561.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 56.474459 258.538041 
+L 556.809116 258.538041 
+L 556.809116 42.641855 
+L 56.474459 42.641855 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="scale-x">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 79.216943 258.538041 
+L 79.216943 42.641855 
+" clip-path="url(#p1c1b56b712)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="79.216943" y="272.135697" transform="rotate(-0 79.216943 272.135697)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 146.106603 258.538041 
+L 146.106603 42.641855 
+" clip-path="url(#p1c1b56b712)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="146.106603" y="272.135697" transform="rotate(-0 146.106603 272.135697)">2.5</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 212.996263 258.538041 
+L 212.996263 42.641855 
+" clip-path="url(#p1c1b56b712)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="212.996263" y="272.135697" transform="rotate(-0 212.996263 272.135697)">5.0</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 279.885923 258.538041 
+L 279.885923 42.641855 
+" clip-path="url(#p1c1b56b712)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="279.885923" y="272.135697" transform="rotate(-0 279.885923 272.135697)">7.5</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 346.775583 258.538041 
+L 346.775583 42.641855 
+" clip-path="url(#p1c1b56b712)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="346.775583" y="272.135697" transform="rotate(-0 346.775583 272.135697)">10.0</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 413.665243 258.538041 
+L 413.665243 42.641855 
+" clip-path="url(#p1c1b56b712)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="413.665243" y="272.135697" transform="rotate(-0 413.665243 272.135697)">12.5</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 480.554903 258.538041 
+L 480.554903 42.641855 
+" clip-path="url(#p1c1b56b712)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="480.554903" y="272.135697" transform="rotate(-0 480.554903 272.135697)">15.0</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 547.444563 258.538041 
+L 547.444563 42.641855 
+" clip-path="url(#p1c1b56b712)" style="fill: none; stroke: #dfe7e3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #425651" x="547.444563" y="272.135697" transform="rotate(-0 547.444563 272.135697)">17.5</text>
+     </g>
+    </g>
+    <g id="x-axis-title">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #415550" x="306.641787" y="289.797416" transform="rotate(-0 306.641787 289.797416)">时间 (s)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="ytick_1">
+     <g id="line2d_17"/>
+     <g id="tick-y-0">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="50.474459" y="231.494557" transform="rotate(-0 50.474459 231.494557)">CPU 1</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_18"/>
+     <g id="tick-y-1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="50.474459" y="180.090703" transform="rotate(-0 50.474459 180.090703)">CPU 2</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19"/>
+     <g id="tick-y-2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="50.474459" y="128.68724" transform="rotate(-0 50.474459 128.68724)">Disk</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_20"/>
+     <g id="tick-y-3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: end; fill: #425651" x="50.474459" y="77.282995" transform="rotate(-0 50.474459 77.282995)">CPU 4</text>
+     </g>
+    </g>
+    <g id="y-axis-title">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: middle; fill: #415550" x="11.20024" y="150.589948" transform="rotate(-90 11.20024 150.589948)">资源</text>
+    </g>
+   </g>
+   <g id="data-value-0">
+    <path d="M 79.216943 243.116885 
+L 79.216943 212.274573 
+L 159.484535 212.274573 
+L 159.484535 243.116885 
+z
+" clip-path="url(#p1c1b56b712)" style="fill: #297c72"/>
+   </g>
+   <g id="data-value-1">
+    <path d="M 172.862467 243.116885 
+L 172.862467 212.274573 
+L 199.618331 212.274573 
+L 199.618331 243.116885 
+z
+" clip-path="url(#p1c1b56b712)" style="fill: #297c72"/>
+   </g>
+   <g id="data-value-2">
+    <path d="M 212.996263 243.116885 
+L 212.996263 212.274573 
+L 346.775583 212.274573 
+L 346.775583 243.116885 
+z
+" clip-path="url(#p1c1b56b712)" style="fill: #297c72"/>
+   </g>
+   <g id="data-value-3">
+    <path d="M 79.216943 191.713031 
+L 79.216943 160.870719 
+L 92.594875 160.870719 
+L 92.594875 191.713031 
+z
+" clip-path="url(#p1c1b56b712)" style="fill: #477c9f"/>
+   </g>
+   <g id="data-value-4">
+    <path d="M 132.728671 191.713031 
+L 132.728671 160.870719 
+L 146.106603 160.870719 
+L 146.106603 191.713031 
+z
+" clip-path="url(#p1c1b56b712)" style="fill: #477c9f"/>
+   </g>
+   <g id="data-value-5">
+    <path d="M 186.240399 191.713031 
+L 186.240399 160.870719 
+L 199.618331 160.870719 
+L 199.618331 191.713031 
+z
+" clip-path="url(#p1c1b56b712)" style="fill: #477c9f"/>
+   </g>
+   <g id="data-value-6">
+    <path d="M 239.752127 191.713031 
+L 239.752127 160.870719 
+L 534.066631 160.870719 
+L 534.066631 191.713031 
+z
+" clip-path="url(#p1c1b56b712)" style="fill: #477c9f"/>
+   </g>
+   <g id="data-value-7">
+    <path d="M 293.263855 191.713031 
+L 293.263855 160.870719 
+L 306.641787 160.870719 
+L 306.641787 191.713031 
+z
+" clip-path="url(#p1c1b56b712)" style="fill: #477c9f"/>
+   </g>
+   <g id="data-value-8">
+    <path d="M 105.972807 140.309177 
+L 105.972807 109.466865 
+L 146.106603 109.466865 
+L 146.106603 140.309177 
+z
+" clip-path="url(#p1c1b56b712)" style="fill: #d88348"/>
+   </g>
+   <g id="data-value-9">
+    <path d="M 132.728671 88.905323 
+L 132.728671 58.063011 
+L 178.21364 58.063011 
+L 178.21364 88.905323 
+z
+" clip-path="url(#p1c1b56b712)" style="fill: #8266a1"/>
+   </g>
+   <g id="data-value-10">
+    <path d="M 266.507991 88.905323 
+L 266.507991 58.063011 
+L 298.615028 58.063011 
+L 298.615028 88.905323 
+z
+" clip-path="url(#p1c1b56b712)" style="fill: #8266a1"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 56.474459 258.538041 
+L 556.809116 258.538041 
+" style="fill: none; stroke: #bfcbc5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="chart-title">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: start; fill: #23332f" x="56.474459" y="16.211198" transform="rotate(-0 56.474459 16.211198)">处理器与磁盘的占用时段</text>
+   </g>
+   <g id="legend_1">
+    <g id="series-4350552031">
+     <path d="M 60.074459 36.879745 
+L 78.074459 36.879745 
+L 78.074459 30.579745 
+L 60.074459 30.579745 
+z
+" style="fill: #297c72; stroke: #297c72; stroke-linejoin: miter"/>
+    </g>
+    <g id="legend-label-4350552031">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: start; fill: #23332f" x="85.274459" y="36.879745" transform="rotate(-0 85.274459 36.879745)">CPU 11</text>
+    </g>
+    <g id="series-4350552032">
+     <path d="M 135.885396 36.879745 
+L 153.885396 36.879745 
+L 153.885396 30.579745 
+L 135.885396 30.579745 
+z
+" style="fill: #477c9f; stroke: #477c9f; stroke-linejoin: miter"/>
+    </g>
+    <g id="legend-label-4350552032">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: start; fill: #23332f" x="161.085396" y="36.879745" transform="rotate(-0 161.085396 36.879745)">CPU 2</text>
+    </g>
+    <g id="series-4469736b">
+     <path d="M 205.970084 36.879745 
+L 223.970084 36.879745 
+L 223.970084 30.579745 
+L 205.970084 30.579745 
+z
+" style="fill: #d88348; stroke: #d88348; stroke-linejoin: miter"/>
+    </g>
+    <g id="legend-label-4469736b">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: start; fill: #23332f" x="231.170084" y="36.879745" transform="rotate(-0 231.170084 36.879745)">Disk</text>
+    </g>
+    <g id="series-4350552034">
+     <path d="M 268.500396 36.879745 
+L 286.500396 36.879745 
+L 286.500396 30.579745 
+L 268.500396 30.579745 
+z
+" style="fill: #8266a1; stroke: #8266a1; stroke-linejoin: miter"/>
+    </g>
+    <g id="legend-label-4350552034">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans', 'PingFang SC'; text-anchor: start; fill: #23332f" x="293.700396" y="36.879745" transform="rotate(-0 293.700396 36.879745)">CPU 4</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1c1b56b712">
+   <rect x="56.474459" y="42.641855" width="500.334657" height="215.896187"/>
+  </clipPath>
+ </defs>
+</svg>

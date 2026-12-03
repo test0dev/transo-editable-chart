@@ -1,0 +1,7 @@
+物种,体重分组,企鹅数
+Adelie,低于均值,70
+Chinstrap,低于均值,31
+Gentoo,低于均值,58
+Adelie,高于均值,11
+Chinstrap,高于均值,37
+Gentoo,高于均值,66

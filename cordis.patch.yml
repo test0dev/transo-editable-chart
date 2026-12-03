@@ -1,0 +1,3 @@
+- insert:
+    - id: transo-editable-charts
+      name: './dist/index.js'

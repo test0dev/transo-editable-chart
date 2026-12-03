@@ -1,0 +1,123 @@
+{
+  "bar": {
+    "name": "柱状图", "icon": "M3 18h16M6 15v-5m5 5V4m5 11V7",
+    "fields": {"x": "category", "y": "number"},
+    "editors": ["title", "axisTitle", "categoryLabel", "scale", "seriesColor", "seriesLabel", "value"],
+    "valueRole": "y",
+    "hint": "双击文字、刻度或柱顶数字编辑，点击柱子或图例换色。"
+  },
+  "line": {
+    "name": "折线图", "icon": "m2 15 5-7 5 3 7-8",
+    "fields": {"x": "number", "y": "number", "group": "category"},
+    "editors": ["title", "axisTitle", "scale", "seriesColor", "seriesLabel", "value"],
+    "valueRole": "y",
+    "hint": "双击标题、刻度或数据点编辑，点击图例换线条颜色。"
+  },
+  "heatmap": {
+    "name": "热图", "icon": "M3 3h14v14H3zM3 10h14M10 3v14",
+    "fields": {"x": "category", "y": "category", "value": "number"},
+    "uniqueCoordinates": true,
+    "editors": ["title", "axisTitle", "categoryLabel", "palette", "paletteTitle", "value"],
+    "valueRole": "value",
+    "hint": "双击文字或色块编辑，点击色标换色带。"
+  },
+  "boxplot": {
+    "name": "箱线图", "icon": "M7 2h7m-3.5 0v4m-5 0h10v9h-10zM5.5 10h10m-5 5v4m-3.5 0h7",
+    "fields": {"x": "category", "y": "number"},
+    "editors": ["title", "axisTitle", "categoryLabel", "scale", "seriesColor", "value"],
+    "valueRole": "y",
+    "hint": "箱内横线为中位数。点击箱体换色，双击右侧圆点修改原始观测值。"
+  },
+  "groupedbar": {
+    "name": "分组柱状图", "icon": "M2 18h17M3 16V9h2v7m2 0V5h2v11m3 0V8h2v8m2 0V3h2v13",
+    "fields": {"x": "category", "group": "category", "y": "number"},
+    "editors": ["title", "axisTitle", "categoryLabel", "scale", "seriesColor", "seriesLabel", "value"],
+    "valueRole": "y",
+    "hint": "双击柱顶数字修改测量值，点击图例色块换色。"
+  },
+  "stackedbar": {
+    "name": "堆积柱状图", "icon": "M3 18h15M4 16V6h4v10m-4-5h4m4 5V3h4v13m-4-8h4",
+    "fields": {"x": "category", "group": "category", "y": "number"},
+    "editors": ["title", "axisTitle", "categoryLabel", "scale", "seriesColor", "seriesLabel", "value"],
+    "valueRole": "y",
+    "hint": "双击柱段修改该组数量，点击图例色块换色。"
+  },
+  "barh": {
+    "name": "水平误差柱状图", "icon": "M3 2v16m1-13h10v3H4m0 3h6v3H4m8-8h6m-1-2v4",
+    "fields": {"y": "category", "x": "number", "error": "number"},
+    "editors": ["title", "axisTitle", "categoryLabel", "scale", "seriesColor", "seriesLabel", "value"],
+    "valueRole": "x",
+    "hint": "双击横柱修改成绩，误差可在 Data Table 中编辑。"
+  },
+  "interval": {
+    "name": "区间条形图", "icon": "M2 4h7v3H2zm10 0h5v3h-5zM5 12h5v3H5zm8 0h5v3h-5z",
+    "fields": {"y": "category", "x": "number", "duration": "number"},
+    "editors": ["title", "axisTitle", "categoryLabel", "scale", "seriesColor", "seriesLabel", "value"],
+    "valueRole": "duration",
+    "hint": "双击区间修改持续时间，起点可在 Data Table 中编辑。"
+  },
+  "scatter": {
+    "name": "分组气泡图", "icon": "M3 13a2 2 0 1 0 4 0 2 2 0 1 0-4 0m7-7a3 3 0 1 0 6 0 3 3 0 1 0-6 0m4 9a1 1 0 1 0 2 0 1 1 0 1 0-2 0",
+    "fields": {"group": "category", "x": "number", "y": "number", "size": "number"},
+    "editors": ["title", "axisTitle", "scale", "seriesColor", "seriesLabel", "value"],
+    "valueRole": "y",
+    "hint": "双击气泡修改 Y 值，点面积可在 Data Table 中编辑。"
+  },
+  "step": {
+    "name": "阶梯图", "icon": "M2 15h5v-5h6V4h5",
+    "fields": {"x": "number", "group": "category", "y": "number"},
+    "editors": ["title", "axisTitle", "scale", "seriesColor", "seriesLabel", "value"],
+    "valueRole": "y",
+    "hint": "双击圆点修改采样值，点击图例换色。三条曲线在纵向错开以便比较。"
+  },
+  "band": {
+    "name": "曲线填充图", "icon": "m2 14 4-8 6 5 6-7v5l-6 6-6-4-4 6z",
+    "fields": {"x": "number", "y": "number", "other": "number"},
+    "editors": ["title", "axisTitle", "scale", "seriesColor", "seriesLabel", "value"],
+    "valueRole": "y",
+    "hint": "双击圆点修改信号 A，信号 B 可在 Data Table 中编辑。"
+  },
+  "stackarea": {
+    "name": "堆积面积图", "icon": "m2 14 5-6 5 2 6-7v14H2zm0 1 5-3 5 1 6-5",
+    "fields": {"x": "number", "group": "category", "y": "number"},
+    "editors": ["title", "axisTitle", "scale", "seriesColor", "seriesLabel", "value"],
+    "valueRole": "y",
+    "hint": "双击各层上沿的圆点修改该层发电量，圆点的高度表示累计量。"
+  },
+  "event": {
+    "name": "事件栅格图", "icon": "M2 3v4m3-4v4m6-4v4m5-4v4M4 11v5m3-5v5m6-5v5m5-5v5",
+    "fields": {"y": "category", "x": "number"},
+    "editors": ["title", "axisTitle", "categoryLabel", "scale", "seriesColor", "seriesLabel", "value"],
+    "valueRole": "x",
+    "hint": "双击事件短线修改发生时间，点击图例换通道颜色。"
+  },
+  "stem": {
+    "name": "茎状图", "icon": "M2 14h16M4 14V8m5 6V3m5 11v4",
+    "fields": {"x": "number", "y": "number"},
+    "editors": ["title", "axisTitle", "scale", "seriesColor", "seriesLabel", "value"],
+    "valueRole": "y",
+    "hint": "双击端点修改振幅，点击图例换色。"
+  },
+  "spatialCurve": {
+    "name": "2D + 3D", "icon": "m3 15 4 2 8-4 2-5-3-4-6 1-2 4 3 3 4-1 1-3",
+    "fields": {"x": "number", "y": "number", "z": "number"},
+    "editors": ["title", "axisTitle", "scale", "palette", "value"],
+    "valueRole": "z",
+    "hint": "双击任一视图的采样点修改高度，点击色标切换两图配色。"
+  },
+  "spatialSurface": {
+    "name": "2D + 3D", "icon": "m2 13 4-6 4 3 4-6 4 6-4 6-4-2-4 3z",
+    "fields": {"x": "number", "y": "number", "z": "number"},
+    "editors": ["title", "axisTitle", "scale", "palette", "value"],
+    "valueRole": "z",
+    "hint": "双击左图的采样点修改曲面高度，点击色标切换两图配色。"
+  },
+  "histogramColorbar": {
+    "name": "直方图色标", "icon": "M2 3h9v14H2zM14 5h2m-2 3h4m-4 3h5m-5 3h3",
+    "fields": {"x": "number", "y": "number", "value": "number"},
+    "uniqueCoordinates": true,
+    "editors": ["title", "axisTitle", "scale", "palette", "paletteTitle", "value"],
+    "valueRole": "value",
+    "hint": "双击左图网格修改场值，右侧横条随之重新计数。点击横条可更换两图的色带。"
+  }
+}
