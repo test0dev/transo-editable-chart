@@ -1,6 +1,7 @@
 {
   "name": "@transo/transo-editable-chart",
   "version": "0.1.0",
+  "license": "MIT",
   "icon": "./icon.svg",
   "description": "Portable editable Matplotlib chart projects for DSH Desktop and local Web.",
   "type": "module",
