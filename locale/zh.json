@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "可编辑图表",
+    "description": "编辑 Matplotlib 图表的数据、标签和配色，预览修改结果并导出 SVG 或 PNG。"
+  }
+}

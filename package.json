@@ -3,15 +3,18 @@
   "version": "0.1.0",
   "license": "MIT",
   "icon": "./icon.svg",
-  "description": "Portable editable Matplotlib chart projects for DSH Desktop and local Web.",
+  "description": "Edit data, labels, and colors in Matplotlib charts, preview your changes, and export SVG or PNG.",
+  "author": "Transo",
   "type": "module",
   "exports": {
     ".": "./dist/index.js",
     "./client": "./dist/client.js",
+    "./locale/*": "./locale/*",
     "./package.json": "./package.json"
   },
   "files": [
     "dist",
+    "locale",
     "skills",
     "examples",
     "cordis.patch.yml",
@@ -24,8 +27,7 @@
     "build": "node scripts/build.mjs",
     "typecheck": "tsc --noEmit",
     "pretest": "npm run build",
-    "test": "tsx --test tests/*.test.ts",
-    "prepack": "npm run build"
+    "test": "tsx --test tests/*.test.ts"
   },
   "dsh": {
     "manifestVersion": 1,
