@@ -55,7 +55,7 @@ const proxy: Record<string, ProxyOptions> | undefined = target ? {
 export default defineConfig({
   base: './',
   plugins: [tailwind(), chartApi],
-  server: { host: '127.0.0.1', port: 6112, strictPort: true, proxy, watch: { ignored: ['**/examples/**', '**/dist/**'] } },
+  server: { host: '127.0.0.1', port: 6112, strictPort: true, proxy, watch: { ignored: ['**/examples/**', '**/lib/**'] } },
   preview: { host: '127.0.0.1', port: 6112, strictPort: true, proxy },
-  build: { outDir: 'dist/web', emptyOutDir: true, target: 'es2022' },
+  build: { outDir: 'lib/web', emptyOutDir: true, target: 'es2022' },
 })

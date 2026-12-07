@@ -7,13 +7,13 @@
   "author": "Transo",
   "type": "module",
   "exports": {
-    ".": "./dist/index.js",
-    "./client": "./dist/client.js",
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
     "./locale/*": "./locale/*",
     "./package.json": "./package.json"
   },
   "files": [
-    "dist",
+    "lib",
     "locale",
     "skills",
     "examples",

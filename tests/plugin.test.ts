@@ -70,7 +70,7 @@ test('DSH Host serves the shared HTML and API, registers the portable Skill and 
 
 test('packaged DSH browser module registers the compound chart suffix and reversible body', async () => {
   let factory: ((require: (name: string) => unknown) => { apply: (ctx: unknown) => void }) | undefined
-  vm.runInNewContext(await readFile('dist/client.js', 'utf8'), {
+  vm.runInNewContext(await readFile('lib/client.js', 'utf8'), {
     window: { __ModuleLoader__: { load(module: { factory: typeof factory }) { factory = module.factory } } },
   })
   assert.ok(factory)

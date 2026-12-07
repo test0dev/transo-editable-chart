@@ -69,7 +69,7 @@ my-charts/
 
 ## JSON Schema
 
-以下为 v1 的 JSON Schema（Draft 2020-12）。实现时由 Skill 携带源文件，构建时复制到 `dist/chart.schema.json`。
+以下为 v1 的 JSON Schema（Draft 2020-12）。实现时由 Skill 携带源文件，构建时复制到 `lib/chart.schema.json`。
 
 ```json
 {
@@ -138,7 +138,7 @@ generating-editable-charts/
 ├── examples/
 │   ├── science-demo/                  # RNA 浓度、双条件时间序列、基因表达热图
 │   └── waterfall/                     # 自定义 Python 瀑布图
-└── dist/
+└── lib/
     ├── index.js
     ├── client.js
     ├── web/                           # index.html、JS、CSS

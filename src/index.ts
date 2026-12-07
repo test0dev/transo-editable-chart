@@ -75,7 +75,7 @@ export function apply(ctx: HostContext, config: Config = {}): void {
           res.writeHead(405).end()
           return
         }
-        const webRoot = path.join(assetRoot, 'dist/web')
+        const webRoot = path.join(assetRoot, 'lib/web')
         const asset = path.resolve(webRoot, decodeURIComponent(relative || 'index.html'))
         if (!asset.startsWith(`${webRoot}${path.sep}`)) {
           res.writeHead(403).end()
