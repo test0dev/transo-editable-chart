@@ -1,11 +1,13 @@
 {
   "name": "@transo/transo-editable-chart",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
+  "packageManager": "pnpm@10.33.4",
   "icon": "./icon.svg",
   "description": "Edit data, labels, and colors in Matplotlib charts, preview your changes, and export SVG or PNG.",
   "author": "Transo",
   "type": "module",
+  "main": "lib/index.js",
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
@@ -18,16 +20,19 @@
     "skills",
     "examples",
     "cordis.patch.yml",
+    "LICENSE",
     "README.md",
     "BUILDING.md",
     "icon.svg"
   ],
   "scripts": {
+    "prepare": "node scripts/setup-hooks.mjs",
     "dev": "vite --host 127.0.0.1",
     "build": "node scripts/build.mjs",
     "typecheck": "tsc --noEmit",
-    "pretest": "npm run build",
-    "test": "tsx --test tests/*.test.ts"
+    "pretest": "pnpm build",
+    "test": "tsx --test tests/*.test.ts",
+    "verify": "node scripts/verify-plugin.mjs"
   },
   "dsh": {
     "manifestVersion": 1,
