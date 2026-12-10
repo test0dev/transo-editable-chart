@@ -76,29 +76,28 @@ export function DataTable({ ref, id, data, commit }: Props) {
     setCell({ kind: 'cell', row, column, previous, value: previous, revision: revision.current })
   }
 
-  return <div className="data-panel">
-    <div className="table-head flex items-center justify-between gap-2.5"><strong id="source">{id}</strong><span id="dimensions">{data.rows.length} 行 · {data.headers.length} 列</span></div>
-    <div className="max-h-[62vh] overflow-auto"><table className="w-full border-separate border-spacing-0 text-left text-sm tabular-nums"><thead><tr>{data.headers.map(column =>
-      <th className="sticky top-0 z-1 text-left" scope="col" key={column}>{column}{Object.entries(mapping).filter(([, name]) => name === column)
+  return <div className="tec-data-panel">
+    <div className="tec-table-head"><strong id="source">{id}</strong><span id="dimensions">{data.rows.length} 行 · {data.headers.length} 列</span></div>
+    <div className="tec-table-scroll"><table className="tec-table"><thead><tr>{data.headers.map(column =>
+      <th scope="col" key={column}>{column}{Object.entries(mapping).filter(([, name]) => name === column)
         .map(([role]) => <small key={role}>{roleNames[role] ?? role}</small>)}</th>
     )}</tr></thead><tbody>{data.rows.map((row, i) => <tr key={i}>{row.map((value, j) => {
       const column = data.headers[j]
       const editing = cell?.row === i && cell.column === column
-      return <td className="cursor-text whitespace-nowrap" key={column} tabIndex={0} onDoubleClick={() => void edit(i, column)}
-        onKeyDown={e => { if (e.target === e.currentTarget && e.key === 'Enter') { e.preventDefault(); void edit(i, column) } }}
-        onMouseLeave={editing ? () => void save() : undefined}>
-        {editing ? <><input ref={input} defaultValue={cell.previous} readOnly={busy}
+      return <td key={column} tabIndex={0} onDoubleClick={() => void edit(i, column)}
+        onKeyDown={e => { if (e.target === e.currentTarget && e.key === 'Enter') { e.preventDefault(); void edit(i, column) } }}>
+        {editing ? <><input ref={input} className="tec-cell-input" defaultValue={cell.previous} readOnly={busy}
           aria-label={'编辑第 ' + (i + 1) + ' 行 ' + column} aria-invalid={!!error}
-          onBlur={() => void save()} onInput={() => { failed.current = null; setError('') }}
+          onInput={() => { failed.current = null; setError('') }}
           onCompositionStart={() => { composing.current = true }}
           onCompositionEnd={() => { composing.current = false; if (saveAfterComposition.current) { saveAfterComposition.current = false; void save() } }}
           onKeyDown={e => {
             if (composing.current || e.nativeEvent.isComposing || busy) return
             if (e.key === 'Escape') { e.preventDefault(); close(true) }
             if (e.key === 'Enter') { e.preventDefault(); void save(true) }
-          }} /><div className="error" role="alert">{error}</div></> : value}
+          }} /><div className="tec-error-text" role="alert">{error}</div></> : value}
       </td>
     })}</tr>)}</tbody></table></div>
-    <p className="note">双击单元格编辑。移出单元格、切换焦点或按 Enter 自动保存，Esc 取消。</p>
+    <p className="tec-note">双击单元格编辑。按 Enter 保存并更新图表，按 Esc 取消。</p>
   </div>
 }

@@ -9,7 +9,7 @@ import addFormats from 'ajv-formats';
 import { parse } from 'csv-parse/sync';
 import { stringify } from 'csv-stringify/sync';
 import lockfile from 'proper-lockfile';
-import { renderSvg, type RenderOptions } from './render.js';
+import { renderSvg, resolveBundledResource, type RenderOptions } from './render.js';
 
 export type Row = Record<string, unknown>;
 export interface ChartItem {
@@ -216,10 +216,24 @@ export async function updateChart(manifest: string, name: string, update: ChartU
         if (update.style.title !== undefined && typeof update.style.title !== 'string') throw new Error('Style title must be a string');
         item.style = { ...item.style, ...update.style };
       }
-      await writeFile(stagingData, data);
-      const stagingSvg = path.join(work, 'render.svg');
-      await renderSvg(stagingData, stagingSvg, item.style, item.scripts ? await projectPath(loaded.root, item.scripts) : undefined, loaded.root, options);
-      const svg = await readFile(stagingSvg, 'utf8');
+      const scriptToRun = item.scripts ? await projectPath(loaded.root, item.scripts) : undefined;
+      const effectiveScriptPath = scriptToRun ?? options.renderer ?? resolveBundledResource('render.py');
+      const cacheKey = options.cache
+        ? await options.cache.computeKey({ scriptPath: effectiveScriptPath, dataText: data, style: item.style }).catch(() => undefined)
+        : undefined;
+      let svg = (cacheKey !== undefined && !options.bypassCache)
+        ? await options.cache?.get(cacheKey)
+        : undefined;
+      if (svg === undefined) {
+        await writeFile(stagingData, data);
+        const stagingSvg = path.join(work, 'render.svg');
+        await renderSvg(stagingData, stagingSvg, item.style, scriptToRun, loaded.root, options);
+        svg = await readFile(stagingSvg, 'utf8');
+        if (!svg.includes('<svg')) throw new Error('Renderer did not produce an SVG document');
+        if (cacheKey !== undefined) {
+          await options.cache?.set(cacheKey, svg);
+        }
+      }
       if (!svg.includes('<svg')) throw new Error('Renderer did not produce an SVG document');
       item.updatedAt = new Date(Math.max(Date.now(), Date.parse(item.updatedAt) + 1)).toISOString();
       await mkdir(path.dirname(output), { recursive: true });
@@ -238,7 +252,7 @@ export async function updateChart(manifest: string, name: string, update: ChartU
   });
 }
 
-/** Regenerate a single chart preview. */
+/** Regenerate a single chart preview (bypasses SVG render cache by default). */
 export async function renderChart(manifest: string, name: string, options: RenderOptions = {}): Promise<Snapshot> {
-  return updateChart(manifest, name, {}, options);
+  return updateChart(manifest, name, {}, { bypassCache: true, ...options });
 }

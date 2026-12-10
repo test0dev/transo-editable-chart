@@ -1,44 +1,81 @@
-import { createRoot } from 'react-dom/client'
 import { useEffect, useState } from 'react'
-import { projects, type ProjectLink } from './chart-api'
-import { Workspace } from './Workspace'
-import { followHostTheme } from './theme'
-import './workspace.css'
+import { createRoot } from 'react-dom/client'
+import { ChartStudio, type SidebarTabInfoLike } from '../client/ChartStudio.tsx'
 
-function Collection({ entries }: { entries: ProjectLink[] }) {
-  function selected() {
-    const requested = new URL(location.href).searchParams.get('selected')
-    return entries.find(item => item.path === requested)?.path ?? entries[0].path
-  }
-  const [path, setPath] = useState(selected)
+function PlaygroundApp() {
+  const [theme, setTheme] = useState<'light' | 'dark'>('light')
+  const requestedProject = new URL(location.href).searchParams.get('project')
+
   useEffect(() => {
-    const back = () => setPath(selected())
-    window.addEventListener('popstate', back)
-    return () => window.removeEventListener('popstate', back)
-  }, [entries])
+    document.documentElement.classList.toggle('dark', theme === 'dark')
+    document.documentElement.dataset.theme = theme
+    return () => {
+      document.documentElement.classList.remove('dark')
+      delete document.documentElement.dataset.theme
+    }
+  }, [theme])
 
-  function selectProject(next: string) {
-    const url = new URL(location.href)
-    url.searchParams.set('selected', next)
-    url.hash = ''
-    history.pushState(null, '', url)
-    setPath(next)
-  }
+  const useTabInfo = requestedProject
+    ? (): SidebarTabInfoLike => ({
+        tab: {
+          contentId: `dsh-resource://file/session/local-demo/${requestedProject}`,
+          navigation: { address: `dsh-resource://file/session/local-demo/${requestedProject}` },
+        },
+      })
+    : undefined
 
-  return <Workspace key={path} path={path} projects={entries} onProject={selectProject}/>
+  return (
+    <div
+      style={{
+        display: 'flex',
+        flexDirection: 'column',
+        width: '100vw',
+        height: '100vh',
+        overflow: 'hidden',
+        background: theme === 'dark' ? '#111113' : '#f4f4f5',
+        color: theme === 'dark' ? '#f4f4f5' : '#18181b',
+        fontFamily: 'Inter, "PingFang SC", system-ui, sans-serif',
+      }}
+    >
+      <header
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          height: 40,
+          padding: '0 14px',
+          borderBottom: `1px solid ${theme === 'dark' ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.1)'}`,
+          fontSize: 12.5,
+          flex: 'none',
+        }}
+      >
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+          <strong>@transo/transo-editable-chart</strong>
+          <span style={{ opacity: 0.65 }}>Right-Sidebar Panel Playground · Resident Python + SVG Cache</span>
+        </div>
+        <button
+          type="button"
+          onClick={() => { setTheme(t => (t === 'light' ? 'dark' : 'light')) }}
+          style={{
+            height: 26,
+            padding: '0 10px',
+            borderRadius: 6,
+            border: `1px solid ${theme === 'dark' ? 'rgba(255,255,255,0.18)' : 'rgba(0,0,0,0.16)'}`,
+            background: 'transparent',
+            color: 'inherit',
+            cursor: 'pointer',
+            fontSize: 12,
+          }}
+        >
+          {theme === 'light' ? '🌙 深色主题' : '☀️ 浅色主题'}
+        </button>
+      </header>
+      <div style={{ flex: 1, minHeight: 0 }}>
+        <ChartStudio sessionId="local-demo" useTabInfo={useTabInfo} />
+      </div>
+    </div>
+  )
 }
 
-followHostTheme()
-const root = createRoot(document.getElementById('app')!)
-root.render(<main className="runtime-loading" aria-busy="true"><p role="status">正在载入图表项目…</p></main>)
-async function start() {
-  const documentPath = new URL(location.href).searchParams.get('project')
-  if (documentPath) {
-    root.render(<Workspace path={documentPath}/>)
-    return
-  }
-  const entries = await projects()
-  if (!entries.length) throw Error('没有找到图表项目，请检查 CHART_ROOT。')
-  root.render(<Collection entries={entries}/>)
-}
-void start().catch(error => root.render(<p role="alert">{error.message}</p>))
+document.body.style.margin = '0'
+createRoot(document.getElementById('app')!).render(<PlaygroundApp />)

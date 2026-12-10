@@ -1,16 +1,18 @@
 {
   "name": "@transo/transo-editable-chart",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "license": "MIT",
   "packageManager": "pnpm@10.33.4",
   "icon": "./icon.svg",
-  "description": "Edit data, labels, and colors in Matplotlib charts, preview your changes, and export SVG or PNG.",
+  "description": "Edit data, labels, and colors in Matplotlib charts in a dedicated right-sidebar panel with a resident Python runtime and render cache.",
   "author": "Transo",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./icon": "./icon.svg",
     "./locale/*": "./locale/*",
     "./package.json": "./package.json"
   },
@@ -41,10 +43,18 @@
     },
     "client": {
       "platform": "web",
-      "immediately": true,
       "inject": [
-        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview"
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-slots"
       ]
+    }
+  },
+  "peerDependencies": {
+    "react": "^18.2.0 || ^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
     }
   },
   "dependencies": {

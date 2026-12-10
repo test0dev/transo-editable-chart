@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import type { RenderCacheLike } from '../host/render-cache.ts';
 
 interface ScriptOptions {
   script: string;
@@ -24,13 +25,19 @@ export interface RenderOptions {
   runner?: string;
   cacheDir?: string;
   runtime?: EditorRuntime;
+  cache?: RenderCacheLike;
+  bypassCache?: boolean;
 }
 
-function resource(file: string): string {
+export function resolveBundledResource(file: string): string {
   const candidate = ['../', '../../'].map(prefix =>
     fileURLToPath(new URL(`${prefix}skills/generating-editable-charts/scripts/${file}`, import.meta.url))).find(path => existsSync(path));
   if (!candidate) throw new Error(`Packaged chart resource was not found: ${file}`);
   return candidate;
+}
+
+function resource(file: string): string {
+  return resolveBundledResource(file);
 }
 
 async function loadRunner(path = resource('run.mjs')): Promise<ScriptRunner & {

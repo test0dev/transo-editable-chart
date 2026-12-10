@@ -1,50 +1,126 @@
-/** Register *.chart.json with DSH's document preview extension point. */
-import React from 'react'
+import { createElement, type ComponentType, type ReactNode } from 'react'
+import { PACKAGE_ID, PLUGIN_ID, TAB_KIND } from '../shared/protocol.ts'
+import { ChartStudio } from './ChartStudio.tsx'
+import { fileAddressBasename, isChartManifestPath, parseSessionFileAddress } from './file-address.ts'
+import { L } from './i18n.ts'
 
-const ID = '@transo/transo-editable-chart'
-
-interface FileResource {
-  status: string
-  value?: { absolutePath: string; version: string }
-}
-interface PreviewProps {
-  sessionId: string
-  resourceAddress: string
-  content: { kind: string; loaded?: (version: string) => void }
-  useResource(address: string): FileResource
-}
-
-/** Embed the same HTML editor served to a local browser. */
-function ChartPreview({ sessionId, resourceAddress, content, useResource }: PreviewProps): React.ReactElement {
-  const metadata = useResource(resourceAddress)
-  const project = metadata.value?.absolutePath
-  const version = metadata.value?.version
-  React.useEffect(() => {
-    if (version && content.kind === 'renderer') content.loaded?.(version)
-  }, [version, content])
-  if (!project) return <p role="status">Loading chart project…</p>
-  return <iframe
-    title="Editable chart project"
-    src={`/generating-editable-charts/session/${encodeURIComponent(sessionId)}/?project=${encodeURIComponent(project)}`}
-    style={{ width: '100%', height: '100%', minHeight: 500, border: 0 }}
-  />
+interface ClientSidebarTabsLike {
+  register(def: {
+    readonly id: string
+    readonly kind: string
+    readonly patterns?: readonly string[]
+    readonly priority?: 'extension' | 'builtin' | 'fallback'
+    readonly canOpen?: (address: string) => boolean
+    readonly title: (address: string) => string
+    readonly keepMounted?: boolean
+    readonly guide?: ReadonlyArray<{
+      readonly id: string
+      readonly order?: number
+      readonly title: () => string
+      readonly description?: () => string
+      readonly icon?: ComponentType
+    }>
+  }): () => void
 }
 
-interface ClientContext {
-  effect(callback: () => () => void): void
-  documentPreviews: {
-    register(definition: { id: string; extensions: string[]; title(): string; loading: 'renderer' }): () => void
-  }
-  slots: {
-    inject(name: string, callback: () => () => void): () => void
-    register(definition: { name: string; key: string }, component: typeof ChartPreview): () => void
-  }
+interface ClientSlotsLike {
+  inject(slotName: string, factory: () => () => void): () => void
+  register(
+    options: {
+      readonly name: string
+      readonly key?: string
+      readonly id?: string
+      readonly order?: number
+      readonly label?: () => string
+      readonly inject?: (sessionId: string) => Record<string, unknown>
+    },
+    component: ComponentType<any>,
+  ): () => void
 }
 
-export const inject = ['documentPreviews', 'slots']
+export interface ClientContextLike {
+  readonly slots: ClientSlotsLike
+  readonly sidebarRightTabs: ClientSidebarTabsLike
+  effect(fn: () => void | (() => void), label?: string): () => void
+}
 
-/** Attach metadata and body with reversible Cordis effects. */
-export function apply(ctx: ClientContext): void {
-  ctx.effect(() => ctx.documentPreviews.register({ id: ID, extensions: ['chart.json'], title: () => 'Editable charts', loading: 'renderer' }))
-  ctx.effect(() => ctx.slots.inject('sidebar.right.tab.document', () => ctx.slots.register({ name: 'sidebar.right.tab.document', key: ID }, ChartPreview)))
+export const name = `${PLUGIN_ID}-client`
+export const inject = ['slots', 'sidebarRightTabs']
+
+function ChartPanelIcon({ size = 18 }: { readonly size?: number }): ReactNode {
+  return createElement(
+    'svg',
+    {
+      width: size,
+      height: size,
+      viewBox: '0 0 24 24',
+      fill: 'none',
+      stroke: 'currentColor',
+      strokeWidth: 1.8,
+      strokeLinecap: 'round',
+      strokeLinejoin: 'round',
+      'aria-hidden': 'true',
+    },
+    createElement('path', { d: 'M3 3v18h18' }),
+    createElement('path', { d: 'M7 15l4-4 3 3 5-6' }),
+    createElement('circle', { cx: 7, cy: 15, r: 1.3 }),
+    createElement('circle', { cx: 11, cy: 11, r: 1.3 }),
+    createElement('circle', { cx: 14, cy: 14, r: 1.3 }),
+    createElement('circle', { cx: 19, cy: 8, r: 1.3 }),
+  )
+}
+
+function GuideIcon(): ReactNode {
+  return createElement(ChartPanelIcon, { size: 18 })
+}
+
+/**
+ * Register `@transo/transo-editable-chart` as a dedicated right-sidebar panel
+ * (claiming `*.chart.json` session files at extension priority with `keepMounted: true`).
+ */
+export function apply(ctx: ClientContextLike): void {
+  ctx.effect(
+    () =>
+      ctx.sidebarRightTabs.register({
+        id: PACKAGE_ID,
+        kind: TAB_KIND,
+        priority: 'extension',
+        patterns: ['*.chart.json'],
+        canOpen: (address: string) => {
+          const parsed = parseSessionFileAddress(address)
+          return parsed !== undefined && isChartManifestPath(parsed.path)
+        },
+        title: (address: string) => fileAddressBasename(address) ?? L('可编辑图表', 'Editable Charts'),
+        keepMounted: true,
+        guide: [
+          {
+            id: 'open',
+            order: 45,
+            title: () => L('可编辑图表', 'Editable Charts'),
+            description: () =>
+              L(
+                '右侧专属 Matplotlib 图表编辑面板，支持直接编辑图表、数据表与样式并导出 SVG/PNG',
+                'Dedicated Matplotlib chart editor panel beside chat for editing charts, data tables, styles, and exporting SVG/PNG',
+              ),
+            icon: GuideIcon,
+          },
+        ],
+      }),
+    `${PLUGIN_ID}: sidebar tab`,
+  )
+
+  ctx.effect(
+    () =>
+      ctx.slots.inject('sidebar.right.pane.tab', () =>
+        ctx.slots.register(
+          {
+            name: 'sidebar.right.pane.tab',
+            key: PACKAGE_ID,
+            inject: (sessionId: string) => ({ sessionId }),
+          },
+          ChartStudio,
+        ),
+      ),
+    `${PLUGIN_ID}: sidebar body`,
+  )
 }

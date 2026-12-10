@@ -162,8 +162,8 @@ export function FigureEditor({ selection, data, frame, previewVersion, autosave,
     }
   }, [frame, previewVersion, shape, original, inline, content])
   return <Dialog.Root open onOpenChange={open => { if (!open) void close() }}>
-    <Dialog.Portal><Dialog.Overlay className="fixed inset-0 z-2 bg-transparent"/>
-      <Dialog.Content ref={setContent} id="edit" data-inline={inline} aria-describedby={undefined} aria-busy={saving}
+    <Dialog.Portal><Dialog.Overlay className="tec-edit-overlay"/>
+      <Dialog.Content ref={setContent} id="edit" className="tec-edit-popover" data-inline={inline} aria-describedby={undefined} aria-busy={saving}
         onOpenAutoFocus={e => {
           e.preventDefault()
           const field = (e.currentTarget as HTMLElement).querySelector<HTMLInputElement|HTMLSelectElement>('input:not([type=color]), select')
@@ -173,9 +173,9 @@ export function FigureEditor({ selection, data, frame, previewVersion, autosave,
         onEscapeKeyDown={e => { e.preventDefault(); void close(!!error) }}
         onCloseAutoFocus={e => { e.preventDefault(); const el = shape.id && frame.contentDocument?.getElementById(shape.id); (el || shape).focus() }}>
         <form noValidate onSubmit={e => { e.preventDefault(); void close() }}>
-          <div className="edit-head"><Dialog.Title asChild><span className="edit-title">{target.label}</span></Dialog.Title>
-            <button id="edit-close" type="button" aria-label="关闭编辑" onClick={() => void close(!!error)}>×</button></div>
-          <div id="edit-controls">
+          <div className="tec-edit-head"><Dialog.Title asChild><span className="tec-edit-title">{target.label}</span></Dialog.Title>
+            <button id="edit-close" className="tec-edit-close" type="button" aria-label="关闭编辑" onClick={() => void close(!!error)}>×</button></div>
+          <div id="edit-controls" className="tec-edit-controls">
             {target.editor === 'value' ? <input ref={input} aria-label={target.label} inputMode="decimal" defaultValue={initial}
               onChange={schedule} onCompositionStart={() => { composing.current = true; clearTimeout(timer.current) }}
               onCompositionEnd={() => { composing.current = false; schedule() }}/> :
@@ -183,11 +183,11 @@ export function FigureEditor({ selection, data, frame, previewVersion, autosave,
                 path={['axes', target.axis, key]} label={['下限','上限','刻度间隔'][i]}/>) :
               <StyleField autosave={autosave} data={data} target={target}/>}
           </div>
-          {saving && <p className="edit-progress" role="status">
-            <span aria-hidden="true" className="inline-block size-3 animate-spin rounded-full border-2 border-current border-t-transparent"/>
+          {saving && <p className="tec-edit-progress" role="status">
+            <span aria-hidden="true" className="tec-spinner tec-spinner-sm"/>
             正在绘图…
           </p>}
-          <p className="error" role="alert">{error || styleError}</p>
+          <p className="tec-error-text" role="alert">{error || styleError}</p>
         </form>
       </Dialog.Content>
     </Dialog.Portal>

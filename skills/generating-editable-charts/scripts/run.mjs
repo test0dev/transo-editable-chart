@@ -1,4 +1,5 @@
 /** Run project Python scripts with the package's pinned WebAssembly runtime. */
+import { createHash } from 'node:crypto'
 import { readFile, realpath } from 'node:fs/promises'
 import { homedir } from 'node:os'
 import { createRequire } from 'node:module'
@@ -130,7 +131,7 @@ async function initialize({ cacheDir, editor }, signal) {
   }
   // Editor redraws restore script-owned state. A one-shot CLI skips these snapshots.
   const executePython = pyodide.runPython(`
-import os, runpy, sys
+import io, os, runpy, sys
 from pathlib import Path
 
 def _chart_executor(reusable):
@@ -149,6 +150,7 @@ def _chart_executor(reusable):
     def execute(script, args):
         old_cwd, old_argv, old_path = os.getcwd(), sys.argv, sys.path[:]
         old_bytecode = sys.dont_write_bytecode
+        old_stdout, old_stderr = sys.stdout, sys.stderr
         if reusable:
             old_environ = os.environ.copy()
         try:
@@ -156,6 +158,9 @@ def _chart_executor(reusable):
             sys.argv = [script, *args]
             sys.path.insert(0, str(Path(script).parent))
             sys.dont_write_bytecode = True
+            # Isolate script stdout/stderr from Emscripten worker pipes to prevent OSError [Errno 29] on print/warnings.
+            sys.stdout = io.StringIO()
+            sys.stderr = io.StringIO()
             if reusable:
                 importlib.machinery.SourceFileLoader.get_code = source_code
             try:
@@ -164,6 +169,8 @@ def _chart_executor(reusable):
                 if error.code not in (None, 0):
                     raise RuntimeError(f'Script exited with status {error.code}') from error
         finally:
+            sys.stdout = old_stdout
+            sys.stderr = old_stderr
             os.chdir(old_cwd)
             sys.argv = old_argv
             sys.path[:] = old_path
@@ -190,7 +197,7 @@ def _chart_executor(reusable):
     return execute
 _chart_executor(${editor ? 'True' : 'False'})
 `)
-  return { pyodide, packageCacheDir, executePython }
+  return { pyodide, packageCacheDir, executePython, analyzedScripts: new Set() }
 }
 
 /** Serialize wheel writes across workers and surface partial package-loading failures. */
@@ -203,7 +210,7 @@ async function loadPackages(packageCacheDir, load, signal) {
 }
 
 /** Mount project files for one execution and remove the mounts before another run. */
-async function execute({ script, args, root }, { pyodide, packageCacheDir, executePython }) {
+async function execute({ script, args, root }, { pyodide, packageCacheDir, executePython, analyzedScripts }) {
   const mounts = []
   const projectRoot = await realpath(root)
   function virtualPath(host) {
@@ -233,7 +240,12 @@ async function execute({ script, args, root }, { pyodide, packageCacheDir, execu
       pythonArgs[index + 1] = virtualPath(path.join(directory, path.basename(filename)))
     }
     const source = await readFile(scriptPath, 'utf8')
-    await loadPackages(packageCacheDir, onLoad => pyodide.loadPackagesFromImports(source, onLoad))
+    const sourceHash = createHash('sha256').update(source).digest('hex')
+    if (!analyzedScripts.has(sourceHash)) {
+      await loadPackages(packageCacheDir, onLoad => pyodide.loadPackagesFromImports(source, onLoad))
+      if (analyzedScripts.size >= 256) analyzedScripts.clear()
+      analyzedScripts.add(sourceHash)
+    }
     await executePython(pythonScript, pythonArgs)
   } finally {
     for (const mount of mounts.reverse()) {

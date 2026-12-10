@@ -109,27 +109,27 @@ export function FigurePreview({ src, lineChart, data, autosave, commit, redraw }
 
   const hasLegend = Boolean(data && figure?.legend.length)
   return <>
-    <div className={hasLegend ? 'chart-paper figure-with-legend' : 'chart-paper'}
+    <div className={hasLegend ? 'tec-chart-paper tec-figure-with-legend' : 'tec-chart-paper'}
       style={{ '--chart-aspect': figure?.aspectRatio } as CSSProperties}>
-      {data && figure && hasLegend && <fieldset ref={legend} className="line-legend" aria-label="折线图图例" disabled={figure.signature !== data.signature}>
-        {figure.legend.map(item => <span className="line-legend-item" key={item.key}>
+      {data && figure && hasLegend && <fieldset ref={legend} className="tec-line-legend" aria-label="折线图图例" disabled={figure.signature !== data.signature}>
+        {figure.legend.map(item => <span className="tec-line-legend-item" key={item.key}>
           {item.colorTarget ? <StyleField autosave={autosave} data={data} swatchOnly
             target={{ ...item.colorTarget, label: item.name + '颜色', fallback: item.stroke ?? item.colorTarget.fallback }}/> :
-            item.stroke && <span className="line-legend-rule" aria-hidden="true"
+            item.stroke && <span className="tec-line-legend-rule" aria-hidden="true"
               style={{ borderColor: item.stroke, borderTopStyle: item.dashed ? 'dashed' : 'solid' }}/>}
           {item.nameTarget ? <StyleField autosave={autosave} data={data}
             target={{ ...item.nameTarget, label: item.name + '名称', fallback: item.nameTarget.fallback ?? item.name }}/> : item.name}
         </span>)}
       </fieldset>}
-      <iframe ref={frame} id="figure" className="block w-full border-0" title="交互式图表" sandbox="allow-same-origin"
+      <iframe ref={frame} id="figure" className="tec-figure-frame" title="交互式图表" sandbox="allow-same-origin"
         inert={Boolean(figure?.signature && !editable)} srcDoc={frameDocument}
         onLoad={event => setBody(event.currentTarget.contentDocument?.body ?? null)}/>
       {body && figure && createPortal(
         <svg {...figure.props} onClick={activate} onDoubleClick={activate} onKeyDown={activate}>{figure.children}</svg>, body)}
     </div>
     {data && (!data.svg || figure?.signature === 'stale') &&
-      <p className="note">{data.svg ? '数据已更新。' : '尚未生成 SVG。'} <button onClick={() => void redraw()}>重新绘图</button></p>}
-    {preview?.error && <p className="error" role="alert">{preview.error}</p>}
+      <p className="tec-note">{data.svg ? '数据已更新。' : '尚未生成 SVG。'} <button type="button" className="tec-btn" onClick={() => void redraw()}>重新绘图</button></p>}
+    {preview?.error && <p className="tec-error-text" role="alert">{preview.error}</p>}
     {selection && data && frame.current && <FigureEditor selection={selection} data={data} frame={frame.current}
       previewVersion={preview?.src} autosave={autosave} commit={commit} onClose={() => setSelection(null)}/>}
   </>

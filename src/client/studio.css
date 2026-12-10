@@ -1,0 +1,1236 @@
+/* Fully scoped styles for @transo/transo-editable-chart right-sidebar panel and portals.
+   Zero unscoped element selectors so nothing leaks into DSH's host UI. */
+
+.tec-root,
+.tec-edit-popover,
+.tec-settings-drawer,
+.tec-download-menu {
+  --tec-bg: var(--dsw-alias-bg-base, var(--bg-page, #ffffff));
+  --tec-surface: var(--dsw-alias-bg-layer-1, var(--bg-surface, #ffffff));
+  --tec-subtle: var(--dsw-alias-interactive-bg-hover, var(--bg-subtle, rgba(15, 22, 36, 0.05)));
+  --tec-bg-active: rgba(59, 130, 246, 0.13);
+  --tec-ink: var(--dsw-alias-label-primary, var(--text-primary, #18181b));
+  --tec-ink-secondary: var(--dsw-alias-label-secondary, #3f3f46);
+  --tec-muted: var(--dsw-alias-label-tertiary, var(--text-muted, #71717a));
+  --tec-border: var(--dsw-alias-border-l2, var(--border-subtle, rgba(37, 39, 45, 0.14)));
+  --tec-edge: var(--dsw-alias-border-l3, var(--border-subtle, rgba(37, 39, 45, 0.24)));
+  --tec-accent: var(--dsw-alias-button-primary-fill, var(--dsw-alias-link, var(--accent-primary, #2563eb)));
+  --tec-shadow: 0 12px 32px rgba(0, 0, 0, 0.16), 0 2px 8px rgba(0, 0, 0, 0.08);
+  --tec-error: var(--dsw-alias-state-error-primary, #dc2626);
+  --tec-ok: #16a34a;
+  --tec-warn: #d97706;
+  color: var(--tec-ink);
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.dark .tec-root,
+[data-ds-dark-theme] .tec-root,
+[data-theme="dark"] .tec-root,
+.dark .tec-edit-popover,
+[data-ds-dark-theme] .tec-edit-popover,
+[data-theme="dark"] .tec-edit-popover,
+.dark .tec-settings-drawer,
+[data-ds-dark-theme] .tec-settings-drawer,
+[data-theme="dark"] .tec-settings-drawer,
+.dark .tec-download-menu,
+[data-ds-dark-theme] .tec-download-menu,
+[data-theme="dark"] .tec-download-menu {
+  --tec-bg: var(--dsw-alias-bg-base, var(--bg-page, #0e0e11));
+  --tec-surface: var(--dsw-alias-bg-layer-1, var(--bg-surface, #19191a));
+  --tec-subtle: var(--dsw-alias-interactive-bg-hover, var(--bg-subtle, rgba(231, 231, 243, 0.08)));
+  --tec-bg-active: rgba(122, 82, 255, 0.22);
+  --tec-ink: var(--dsw-alias-label-primary, var(--text-primary, #f5f5f5));
+  --tec-ink-secondary: var(--dsw-alias-label-secondary, #c0c0c3);
+  --tec-muted: var(--dsw-alias-label-tertiary, var(--text-muted, #8a8a93));
+  --tec-border: var(--dsw-alias-border-l2, var(--border-subtle, rgba(238, 238, 246, 0.14)));
+  --tec-edge: var(--dsw-alias-border-l3, var(--border-subtle, rgba(239, 239, 245, 0.24)));
+  --tec-accent: var(--dsw-alias-button-primary-fill, var(--dsw-alias-link, var(--accent-primary, #7a52ff)));
+  --tec-shadow: 0 14px 36px rgba(0, 0, 0, 0.55), 0 2px 10px rgba(0, 0, 0, 0.35);
+  --tec-error: var(--dsw-alias-state-error-primary, #f87171);
+  --tec-ok: #4ade80;
+  --tec-warn: #fbbf24;
+}
+
+.tec-root *,
+.tec-edit-popover *,
+.tec-settings-drawer *,
+.tec-download-menu * {
+  box-sizing: border-box;
+}
+
+.tec-root {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--tec-bg);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.tec-root [hidden] {
+  display: none !important;
+}
+
+/* Spinner */
+@keyframes tec-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.tec-spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  animation: tec-spin 0.75s linear infinite;
+  flex: none;
+}
+
+.tec-spinner-sm {
+  width: 12px;
+  height: 12px;
+}
+
+.tec-spinner-lg {
+  width: 22px;
+  height: 22px;
+  border-width: 2.2px;
+}
+
+/* Topbar (aligned 1:1 with transo-markdown-editor 44px topbar & 28px controls) */
+.tec-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  min-height: 44px;
+  border-bottom: 1px solid var(--tec-border);
+  background: var(--tec-bg);
+  color: var(--tec-ink);
+  flex-shrink: 0;
+}
+
+.tec-topbar-left,
+.tec-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.tec-topbar-left {
+  flex: 1;
+}
+
+.tec-topbar-right {
+  flex-shrink: 0;
+}
+
+.tec-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  box-sizing: border-box;
+  height: 28px;
+  padding: 0 9px;
+  border: 1px solid var(--tec-edge);
+  border-radius: 7px;
+  background: transparent;
+  color: var(--tec-ink-secondary);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+
+.tec-btn:hover:not(:disabled) {
+  background: var(--tec-subtle);
+  color: var(--tec-ink);
+}
+
+.tec-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.tec-btn-active {
+  background: var(--tec-bg-active);
+  border-color: var(--tec-accent);
+  color: var(--tec-ink);
+}
+
+.tec-btn-icon {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+}
+
+.tec-btn-primary {
+  background: var(--tec-accent);
+  border-color: var(--tec-accent);
+  color: #ffffff;
+}
+
+.tec-btn-primary:hover:not(:disabled) {
+  filter: brightness(1.06);
+  background: var(--tec-accent);
+  color: #ffffff;
+}
+
+.tec-path-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-sizing: border-box;
+  height: 28px;
+  min-width: 0;
+  max-width: 280px;
+  padding: 0 9px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: var(--tec-subtle);
+  color: var(--tec-ink);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 120ms ease;
+}
+
+.tec-path-pill:hover {
+  border-color: var(--tec-edge);
+}
+
+.tec-path-pill span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Resident Python status pill */
+.tec-runtime-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: 999px;
+  border: 1px solid var(--tec-edge);
+  background: var(--tec-subtle);
+  color: var(--tec-muted);
+  font-size: 11.5px;
+  white-space: nowrap;
+}
+
+.tec-runtime-badge-btn {
+  cursor: pointer;
+  font: inherit;
+  font-size: 11.5px;
+}
+
+.tec-runtime-badge-btn:hover {
+  border-color: var(--tec-accent);
+  color: var(--tec-ink);
+}
+
+.tec-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--tec-muted);
+  flex: none;
+}
+
+.tec-dot-ready {
+  background: var(--tec-ok);
+}
+
+.tec-dot-warming {
+  background: var(--tec-warn);
+  animation: tec-pulse 1.1s ease-in-out infinite;
+}
+
+.tec-dot-error {
+  background: var(--tec-error);
+}
+
+@keyframes tec-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+/* Segmented mode tabs (Preview / Data Table) */
+.tec-mode-tabs {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  gap: 2px;
+  height: 28px;
+  border-radius: 7px;
+  border: 1px solid var(--tec-edge);
+  background: var(--tec-subtle);
+}
+
+.tec-mode-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 22px;
+  padding: 0 9px;
+  border: none;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--tec-muted);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.tec-mode-tab:hover {
+  color: var(--tec-ink);
+}
+
+.tec-mode-tab[data-state="active"],
+.tec-mode-tab[aria-selected="true"] {
+  background: var(--tec-bg);
+  color: var(--tec-ink);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+/* Error/info banner */
+.tec-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 12px;
+  font-size: 12px;
+  border-bottom: 1px solid var(--tec-edge);
+  background: rgba(239, 68, 68, 0.08);
+  color: var(--tec-error);
+  flex: none;
+}
+
+/* Main split body: collapsible project drawer + chart editor pane */
+.tec-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.tec-drawer {
+  width: 220px;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--tec-edge);
+  background: var(--tec-surface);
+  min-height: 0;
+  overflow: hidden;
+}
+
+.tec-drawer-header {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px;
+  border-bottom: 1px solid var(--tec-edge);
+  flex: none;
+}
+
+.tec-search {
+  flex: 1;
+  min-width: 0;
+  height: 28px;
+  padding: 0 8px;
+  border: 1px solid var(--tec-edge);
+  border-radius: 6px;
+  background: var(--tec-bg);
+  color: var(--tec-ink);
+  font: inherit;
+  font-size: 12px;
+}
+
+.tec-search:focus {
+  outline: 1.5px solid var(--tec-accent);
+  outline-offset: -1px;
+}
+
+.tec-drawer-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tec-drawer-section-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--tec-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 6px;
+}
+
+.tec-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tec-list-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  width: 100%;
+  padding: 7px 8px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--tec-ink);
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+
+.tec-list-item:hover {
+  background: var(--tec-subtle);
+}
+
+.tec-list-item-active {
+  background: rgba(59, 130, 246, 0.1);
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+.tec-list-item-name {
+  font-size: 12.5px;
+  font-weight: 600;
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tec-list-item-meta {
+  font-size: 11px;
+  color: var(--tec-muted);
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tec-dataset-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--tec-ink);
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+
+.tec-dataset-item:hover {
+  background: var(--tec-subtle);
+}
+
+.tec-dataset-item[aria-current="true"] {
+  background: var(--tec-subtle);
+  border-color: var(--tec-edge);
+}
+
+.tec-glyph {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  border: 1px solid var(--tec-edge);
+  background: var(--tec-bg);
+  color: var(--tec-accent);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+
+.tec-glyph svg {
+  width: 15px;
+  height: 15px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Main workspace column */
+.tec-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--tec-bg);
+}
+
+.tec-dataset-strip {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--tec-edge);
+  background: var(--tec-surface);
+  overflow-x: auto;
+  flex: none;
+}
+
+.tec-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 26px;
+  padding: 0 9px;
+  border: 1px solid var(--tec-edge);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--tec-muted);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  flex: none;
+}
+
+.tec-chip:hover {
+  background: var(--tec-subtle);
+  color: var(--tec-ink);
+}
+
+.tec-chip[aria-current="true"] {
+  background: rgba(59, 130, 246, 0.12);
+  border-color: rgba(59, 130, 246, 0.4);
+  color: var(--tec-accent);
+  font-weight: 600;
+}
+
+.tec-workspace-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 14px 16px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tec-chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tec-chart-kind {
+  font-size: 11px;
+  color: var(--tec-muted);
+}
+
+.tec-chart-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  color: var(--tec-ink);
+}
+
+.tec-chart-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tec-chart-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tec-render-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  color: var(--tec-muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.tec-message {
+  margin: 0;
+  white-space: pre-wrap;
+  color: var(--tec-error);
+  font-size: 12.5px;
+}
+
+.tec-message:empty {
+  display: none;
+}
+
+/* Figure preview card */
+.tec-figure-card,
+.tec-data-panel {
+  background: var(--tec-surface);
+  border: 1px solid var(--tec-edge);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tec-figure-card {
+  margin: 0;
+  padding: 12px 14px 0;
+}
+
+.tec-chart-paper {
+  --chart-aspect: 1.90244;
+  max-width: calc(62vh * var(--chart-aspect));
+  margin-inline: auto;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.tec-figure-frame,
+.tec-figure-with-legend::after {
+  aspect-ratio: var(--chart-aspect);
+}
+
+.tec-figure-frame {
+  display: block;
+  width: 100%;
+  border: 0;
+  color-scheme: only light;
+  background: #ffffff;
+}
+
+.tec-figure-with-legend {
+  position: relative;
+  display: flow-root;
+  color-scheme: only light;
+  background: #ffffff;
+  color: #1d302e;
+}
+
+.tec-figure-with-legend::after {
+  content: "";
+  display: block;
+  width: 100%;
+}
+
+.tec-figure-with-legend .tec-figure-frame {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  max-height: none;
+  aspect-ratio: auto;
+}
+
+.tec-line-legend {
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4px 16px;
+  margin: 0;
+  padding: 4px 0;
+  border: 0;
+  min-width: 0;
+}
+
+.tec-line-legend-item {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #1d302e;
+}
+
+.tec-line-legend input[type="color"] {
+  width: 24px;
+  height: 22px;
+  cursor: pointer;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.tec-line-legend input[type="color"]::-webkit-color-swatch {
+  border: 0;
+  border-radius: 3px;
+}
+
+.tec-line-legend input:not([type="color"]) {
+  field-sizing: content;
+  width: auto;
+  max-width: 24ch;
+  padding: 2px 4px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font: inherit;
+  color: #1d302e;
+  background: transparent;
+}
+
+.tec-line-legend input:not([type="color"]):hover,
+.tec-line-legend input:not([type="color"]):focus-visible {
+  border-color: rgba(0, 0, 0, 0.22);
+  outline: none;
+}
+
+.tec-line-legend-rule {
+  width: 22px;
+  border-top-width: 2px;
+}
+
+.tec-figcaption {
+  padding: 8px 0;
+  border-top: 1px solid var(--tec-edge);
+  color: var(--tec-muted);
+  font-size: 12px;
+}
+
+.tec-figcaption a {
+  color: var(--tec-accent);
+  text-decoration: none;
+}
+
+.tec-figcaption a:hover {
+  text-decoration: underline;
+}
+
+.tec-note {
+  margin: 10px 14px;
+  font-size: 12px;
+  color: var(--tec-muted);
+}
+
+/* Data table */
+.tec-table-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--tec-edge);
+}
+
+.tec-table-head strong {
+  font-size: 13px;
+  color: var(--tec-ink);
+}
+
+.tec-table-head span {
+  font-size: 12px;
+  color: var(--tec-muted);
+}
+
+.tec-table-scroll {
+  max-height: 60vh;
+  overflow: auto;
+}
+
+.tec-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.tec-table th,
+.tec-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--tec-edge);
+  white-space: nowrap;
+}
+
+.tec-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--tec-surface);
+  color: var(--tec-ink);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tec-table th small {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--tec-muted);
+  border: 1px solid var(--tec-edge);
+  border-radius: 4px;
+  padding: 0 4px;
+}
+
+.tec-table td {
+  cursor: text;
+}
+
+.tec-table td:hover,
+.tec-table td:focus {
+  background: var(--tec-subtle);
+  outline: none;
+}
+
+.tec-cell-input {
+  width: 100%;
+  min-width: 72px;
+  padding: 4px 6px;
+  border: 1px solid var(--tec-accent);
+  border-radius: 5px;
+  background: var(--tec-bg);
+  color: var(--tec-ink);
+  font: inherit;
+}
+
+.tec-error-text {
+  margin: 4px 0 0;
+  color: var(--tec-error);
+  font-size: 12px;
+  white-space: pre-wrap;
+}
+
+.tec-error-text:empty {
+  display: none;
+}
+
+/* Empty & centered loading state */
+.tec-loading {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 220px;
+  padding: 28px 24px;
+  color: var(--tec-muted);
+  text-align: center;
+}
+
+.tec-loading-text {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.tec-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 28px 24px;
+  gap: 10px;
+  color: var(--tec-muted);
+}
+
+.tec-empty-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--tec-ink);
+}
+
+.tec-empty-desc {
+  max-width: 380px;
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+/* Inline SVG Edit Popover (rendered in Radix Dialog Portal) */
+.tec-edit-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: transparent;
+}
+
+.tec-edit-popover {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  z-index: 61;
+  width: min(250px, calc(100vw - 16px));
+  padding: 9px 11px 12px;
+  border: 1px solid var(--tec-edge);
+  border-radius: 8px;
+  background: var(--tec-surface);
+  color: var(--tec-ink);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+.tec-edit-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+  color: var(--tec-muted);
+  font-size: 12px;
+}
+
+.tec-edit-close {
+  border: 0;
+  background: transparent;
+  color: var(--tec-muted);
+  padding: 0 4px;
+  line-height: 20px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.tec-edit-close:hover {
+  color: var(--tec-ink);
+}
+
+.tec-edit-controls {
+  display: flex;
+  gap: 6px;
+}
+
+.tec-edit-controls label {
+  flex: 1;
+  min-width: 0;
+  font-size: 12px;
+  color: var(--tec-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.tec-edit-controls input,
+.tec-edit-controls select {
+  min-width: 0;
+  width: 100%;
+  padding: 5px 8px;
+  border: 1px solid var(--tec-edge);
+  border-radius: 5px;
+  background: var(--tec-bg);
+  color: var(--tec-ink);
+  font: inherit;
+  font-size: 13px;
+}
+
+.tec-edit-controls input[type="color"] {
+  width: 38px;
+  padding: 2px;
+  flex: none;
+  cursor: pointer;
+}
+
+.tec-edit-popover[data-inline="true"] {
+  padding: 4px 26px 4px 4px;
+}
+
+.tec-edit-popover[data-inline="true"] .tec-edit-head {
+  margin: 0;
+}
+
+.tec-edit-popover[data-inline="true"] .tec-edit-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.tec-edit-popover[data-inline="true"] .tec-edit-close {
+  position: absolute;
+  right: 3px;
+  top: 7px;
+}
+
+.tec-edit-progress {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: var(--tec-muted);
+}
+
+/* Chart Settings Drawer (rendered in Radix Dialog Portal) */
+.tec-settings-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.tec-settings-drawer {
+  position: fixed;
+  inset: 0 0 0 auto;
+  z-index: 71;
+  display: flex;
+  flex-direction: column;
+  width: min(410px, 100vw);
+  height: 100dvh;
+  background: var(--tec-surface);
+  color: var(--tec-ink);
+  border-left: 1px solid var(--tec-edge);
+  box-shadow: -8px 0 28px rgba(0, 0, 0, 0.16);
+}
+
+.tec-settings-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 8px;
+}
+
+.tec-settings-heading h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 650;
+}
+
+.tec-settings-close {
+  border: 1px solid var(--tec-edge);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--tec-ink);
+  padding: 0 8px;
+  font-size: 20px;
+  line-height: 26px;
+  cursor: pointer;
+}
+
+.tec-settings-drawer > p {
+  margin: 0;
+  padding: 0 20px 14px;
+  color: var(--tec-muted);
+  font-size: 12.5px;
+}
+
+.tec-settings-form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.tec-settings-scroll {
+  flex: 1;
+  overflow: auto;
+  padding: 0 20px 12px;
+}
+
+.tec-settings-scroll fieldset {
+  margin: 0 0 16px;
+  padding: 14px 0 0;
+  border: 0;
+  border-top: 1px solid var(--tec-edge);
+  min-width: 0;
+}
+
+.tec-settings-scroll legend {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0 8px 0 0;
+  color: var(--tec-ink);
+}
+
+.tec-settings-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.tec-settings-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  font-size: 12px;
+  color: var(--tec-muted);
+}
+
+.tec-settings-fields input,
+.tec-settings-fields select {
+  min-width: 0;
+  width: 100%;
+  padding: 5px 8px;
+  border: 1px solid var(--tec-edge);
+  border-radius: 6px;
+  background: var(--tec-bg);
+  color: var(--tec-ink);
+  font: inherit;
+  font-size: 12.5px;
+}
+
+.tec-settings-fields .tec-settings-check {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  grid-column: 1 / -1;
+  color: var(--tec-ink);
+  font-size: 13px;
+}
+
+.tec-settings-check input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: var(--tec-accent);
+}
+
+.tec-settings-fields .tec-settings-color {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  grid-column: 1 / -1;
+  color: var(--tec-ink);
+}
+
+.tec-settings-color input {
+  width: 38px;
+  height: 28px;
+  padding: 2px;
+  cursor: pointer;
+  flex: none;
+}
+
+.tec-settings-footer {
+  border-top: 1px solid var(--tec-edge);
+  padding: 12px 20px;
+  background: var(--tec-surface);
+  flex: none;
+}
+
+.tec-settings-footer .tec-error-text {
+  max-height: 120px;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+  margin: 0 0 10px;
+}
+
+.tec-settings-footer-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* Download dropdown (aligned with transo-markdown-editor exportMenuWrap) */
+.tec-download {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.tec-download-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 45;
+  min-width: 120px;
+  padding: 6px;
+  border: 1px solid var(--tec-edge);
+  border-radius: 11px;
+  background: var(--tec-surface);
+  color: var(--tec-ink);
+  box-shadow: var(--tec-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tec-download-menu button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  padding: 7px 8px;
+  border: 0;
+  border-radius: 7px;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  background: transparent;
+  color: var(--tec-ink);
+  cursor: pointer;
+  transition: background-color 110ms ease;
+}
+
+.tec-download-menu button:hover:not(:disabled) {
+  background: var(--tec-subtle);
+}
+
+.tec-download-menu button svg {
+  color: var(--tec-muted);
+}
+
+.tec-download-error {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 4px);
+  width: min(260px, 75vw);
+  margin: 0;
+  padding: 7px 9px;
+  border: 1px solid var(--tec-edge);
+  border-radius: 6px;
+  background: var(--tec-surface);
+  color: var(--tec-error);
+  font-size: 12px;
+  z-index: 41;
+}
+
+@media (max-width: 640px) {
+  .tec-drawer {
+    width: 185px;
+  }
+  .tec-runtime-label {
+    display: none;
+  }
+}
