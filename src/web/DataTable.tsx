@@ -89,6 +89,7 @@ export function DataTable({ ref, id, data, commit }: Props) {
         {editing ? <><input ref={input} className="tec-cell-input" defaultValue={cell.previous} readOnly={busy}
           aria-label={'编辑第 ' + (i + 1) + ' 行 ' + column} aria-invalid={!!error}
           onInput={() => { failed.current = null; setError('') }}
+          onBlur={() => { void save(false) }}
           onCompositionStart={() => { composing.current = true }}
           onCompositionEnd={() => { composing.current = false; if (saveAfterComposition.current) { saveAfterComposition.current = false; void save() } }}
           onKeyDown={e => {
@@ -98,6 +99,6 @@ export function DataTable({ ref, id, data, commit }: Props) {
           }} /><div className="tec-error-text" role="alert">{error}</div></> : value}
       </td>
     })}</tr>)}</tbody></table></div>
-    <p className="tec-note">双击单元格编辑。按 Enter 保存并更新图表，按 Esc 取消。</p>
+    <p className="tec-note">双击单元格编辑。按 Enter 或点击其他区域保存并更新图表，按 Esc 取消。</p>
   </div>
 }

@@ -1,6 +1,6 @@
 {
   "name": "@transo/transo-editable-chart",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "license": "MIT",
   "packageManager": "pnpm@10.33.4",
   "icon": "./icon.svg",

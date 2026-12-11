@@ -42,7 +42,7 @@ function ScaleField({ autosave, data, path, label }: FieldProps) {
   return <label>{label}<input ref={field} type="number" step="any" placeholder="自动" onChange={e => {
     const input = e.currentTarget
     if (input.validity.badInput) { input.reportValidity(); return }
-    autosave.schedule([{ path, previous: saved, value: input.value === '' ? null : input.valueAsNumber }], 250)
+    autosave.schedule([{ path, previous: saved, value: input.value === '' ? null : input.valueAsNumber }], 500)
   }}/></label>
 }
 
@@ -61,7 +61,7 @@ export function StyleField({ autosave, data, target, swatchOnly = false }: Pick<
   function update(value: string) {
     edited.current = true
     setDraft(value)
-    if (!composing.current) autosave.schedule([{ path, previous: saved, value }], editor === 'palette' ? 0 : 250)
+    if (!composing.current) autosave.schedule([{ path, previous: saved, value }], editor === 'palette' ? 0 : 500)
   }
   if (swatchOnly) {
     // The native picker expects hex, while saved styles may use named colors.
@@ -123,7 +123,7 @@ export function FigureEditor({ selection, data, frame, previewVersion, autosave,
   function schedule() {
     clearTimeout(timer.current)
     setError('')
-    if (!composing.current) timer.current = setTimeout(() => void saveValue(), 300)
+    if (!composing.current) timer.current = setTimeout(() => void saveValue(), 600)
   }
   async function close(discardInvalid = false) {
     autosave.flush()
