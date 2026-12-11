@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Editable Charts",
-    "description": "Edit data, labels, and colors in Matplotlib charts, preview your changes, and export SVG or PNG."
+    "description": "Edit data, labels, colors, and styles in Matplotlib charts, preview changes live, and export SVG or PNG.",
+    "detail": "README_en.md"
   }
 }
